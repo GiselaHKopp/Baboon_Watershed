@@ -1,0 +1,35 @@
+---
+title: "References & Session Info"
+output: html_notebook
+editor_options:
+  chunk_output_type: console
+---
+
+# References and Session Info
+
+## Session Info
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,
+                      comment = "#>",
+                      collapse = TRUE)
+knitr::opts_knit$set(root.dir = '../')
+
+# load all packages once more that were used within
+library(tidyverse)
+library(ggplot2)
+library(ggthemes)
+library(ggforce)
+library(ggridges)
+library(ggsci)
+library(wesanderson)
+```
+
+```{r}
+sessionInfo()
+```
+
+## References
+
+<div id="refs"></div>
+---

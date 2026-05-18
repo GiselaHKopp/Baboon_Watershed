@@ -1,0 +1,21 @@
+---
+title: "Project development"
+output: html_notebook
+---
+
+# Project development
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,
+                      comment = "#>",
+                      collapse = TRUE)
+knitr::opts_knit$set(root.dir = '../')
+```
+
+Here I track and document the development of the project in a diary style. 
+
+## General idea
+
+
+
+---

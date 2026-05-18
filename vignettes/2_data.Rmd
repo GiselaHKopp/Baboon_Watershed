@@ -1,0 +1,442 @@
+---
+title: "Data"
+output: html_notebook
+editor_options:
+  chunk_output_type: inline
+---
+
+# Data
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,
+                      comment = "#>",
+                      collapse = TRUE)
+knitr::opts_knit$set(root.dir = '../')
+```
+
+Data compiled and used in this project
+
+```{r load packages for data processing, hide=TRUE}
+
+library(tidyverse)
+library(ggplot2)
+library(ggthemes)
+#library(ggforce)
+#library(ggridges)
+#library(ggsci)
+library(wesanderson)
+#library(ggallin)
+#library(ggdark)
+```
+
+
+## Data collection
+We collected faecal samples for DNA extraction in Ennedi, Chad.
+
+## Data generation
+DNA was extracted using Qiagen stool kits and 150EP sequenced. All processing was run on the BinAC.  
+
+```{r import samples overview}
+load("data/Ennedi_stats.RData")
+str(stats)
+
+papio_stats <- filter(stats, blast_species == "Papio")
+str(papio_stats)
+
+```
+
+
+
+## Data processing
+First we evaluate the quality of the data
+
+```{r raw reads}
+
+total_raw_reads <- sum(papio_stats$Raw.reads, na.rm = TRUE)
+total_raw_reads
+
+mean_raw_reads <- mean(papio_stats$Raw.reads, na.rm = TRUE)
+mean_raw_reads
+
+sd_raw_reads <- sd(papio_stats$Raw.reads, na.rm = TRUE)
+sd_raw_reads
+
+```
+
+Calculate total and mean number of quality filtered reads
+!!!Be careful with PE reads!!!
+```{r quality filtered reads}
+
+total_filtered_reads <- 
+  sum(papio_stats$X02_trim_Both.Surviving.Reads, na.rm = TRUE)*2 +   
+  sum(papio_stats$X02_trim_Forward.Only.Surviving.Reads, na.rm = TRUE) + 
+  sum(papio_stats$X02_trim_Reverse.Only.Surviving.Reads, na.rm = TRUE)
+
+total_filtered_reads
+
+percent_filtered_reads <- total_filtered_reads/total_raw_reads
+percent_filtered_reads
+
+
+
+```
+
+Calculate mapped reads
+```{r mapped reads}
+median_mapped_reads <- median(papio_stats$mt_04_merge_mapped, na.rm = TRUE)
+median_mapped_reads
+
+IQR_mapped_reads <- IQR(papio_stats$mt_04_merge_mapped, na.rm = TRUE)
+IQR_mapped_reads
+
+range_mapped_reads <- range(papio_stats$mt_04_merge_mapped, na.rm = TRUE)
+range_mapped_reads
+
+```
+
+Calculate duplicates
+```{r duplicates}
+
+median_dedupl_reads <- median(papio_stats$mt_05_dedupl_in.total, na.rm = TRUE)
+median_dedupl_reads
+
+IQR_dedupl_reads <- IQR(papio_stats$mt_05_dedupl_in.total, na.rm = TRUE)
+IQR_dedupl_reads
+
+range_dedupl_reads <- range(papio_stats$mt_05_dedupl_in.total, na.rm = TRUE)
+range_dedupl_reads
+```
+
+
+Calculate final coverage
+```{r final coverage}
+median_final_coverage <- median(papio_stats$avg_coverage_mt, na.rm = TRUE)
+median_final_coverage
+
+IQR_final_coverage <- IQR(papio_stats$avg_coverage_mt, na.rm = TRUE)
+IQR_final_coverage
+
+range_final_coverage <- range(papio_stats$avg_coverage_mt, na.rm = TRUE)
+range_final_coverage
+
+```
+
+Calculate final coverage for included samples (above coverage and %N threshold)
+```{r final coverage subset}
+sample_subset <- papio_stats %>%
+  filter(avg_coverage_mt > 10)
+
+median_final_coverage_subset <- median(sample_subset$avg_coverage_mt, na.rm = TRUE)
+median_final_coverage_subset
+
+IQR_final_coverage_subset <- IQR(sample_subset$avg_coverage_mt, na.rm = TRUE)
+IQR_final_coverage_subset
+
+range_final_coverage_subset <- range(sample_subset$avg_coverage_mt, na.rm = TRUE)
+range_final_coverage_subset
+
+```
+
+```{r N content}
+mean_final_N_subset <- mean(sample_subset$Nratio_mt, na.rm = TRUE)
+mean_final_N_subset
+
+sd_final_N_subset <- sd(sample_subset$Nratio_mt, na.rm = TRUE)
+sd_final_N_subset
+
+median_final_N_subset <- median(sample_subset$Nratio_mt, na.rm = TRUE)
+median_final_N_subset
+
+IQR_final_N_subset <- IQR(sample_subset$Nratio_mt, na.rm = TRUE)
+IQR_final_N_subset
+
+range_final_N_subset <- range(sample_subset$Nratio_mt, na.rm = TRUE)
+range_final_N_subset
+```
+
+
+
+
+
+
+
+
+
+
+```{r figure percentage dedupl mapped reads per library type}
+theme_set(theme_bw()) #set theme to black and white
+
+#compare reads (y-axis) between sequencing strategies (x-axis) and color according to library prep (shotgun vs. capture)
+ggplot(filter(samples_overview2022, !is.na(total_raw_reads)), 
+       aes(x = fct_reorder(seq_approach, dedupl_reads), 
+           y = 100*(dedupl_reads/total_reads_posttrim), 
+           color = paste(seq_approach, sample_type), 
+           shape = seq_approach)) +
+
+   geom_line(aes(group = ID), color = "darkgrey", position = position_dodge(0.2), show.legend = FALSE) + #add line to connect samples present in both library approaches
+  
+  geom_boxplot(alpha = 0.0, show.legend = FALSE, outlier.shape = NA) + #add boxplots but don't include them in legend
+  
+  geom_point(size = 3, alpha = 0.6, aes(group = ID), position = position_dodge(0.2)) + #make points, transparent, and group samples
+  
+    #geom_violin(alpha = 0.5) + #or add violin plots
+  
+ 
+  
+  #stat_summary(fun = median, geom = "point", size = 5, alpha = 0.3, position = position_dodge(0.5)) +
+  
+  facet_wrap(~sample_type) +
+  
+  #scale_y_log10(labels = abbreviate) +
+  
+  # annotation_logticks(sides = "l") +
+  
+  labs(x = "", y = "% mapped reads (deduplicated)") + #adjust axis labels
+  
+  scale_color_viridis_d() +
+  
+  #scale_x_discrete(guide = guide_axis(n.dodge=3)) + #avoid overlap of x-axis labels
+
+  theme(legend.title = element_blank()) + #remove legend title
+  
+  #theme(legend.position = "bottom") + #put legend at bottom
+  
+  theme(panel.grid.major.x = element_blank()) #+ #remove x-axis grid lines
+  
+  #theme(axis.ticks.x = element_blank(), axis.text.x = element_blank()) #remove x-axis ticks and text
+
+
+```
+
+Finally, let's have a look at the coverage
+
+```{r figure initial and final coverage}
+
+theme_set(theme_bw()) #set theme to black and white
+
+#relate initial coverage (y-axis) to final coverage (x-axis), color according to library prep (shotgun vs. capture) and sample type, shape according to original run or resequencing
+ggplot(data_overview, aes(x = Final_Coverage, y = Initial_Coverage, color = paste(library, Sample_type), shape = original_resequence)) +
+  
+  geom_line(aes(group = Sample_No), color = "lightgrey", show.legend = FALSE) + #connect same samples
+  
+  geom_point(size = 3, alpha = 0.8, aes(group = Sample_No)) + #add points with slight transparency
+  
+  scale_y_log10() + #make y-axis logarithmic
+  
+  scale_x_log10() + #make x-axis logarithmic
+  
+  annotation_logticks() +
+  
+  labs(x = "final mt coverage", y = "initial mt coverage (incl. duplicates)") + #adjust axis labels
+  
+  scale_color_manual(values = wes_palette("Zissou1", n = 5))
+  
+  theme(legend.title = element_blank()) + #set legend title
+  
+  theme(legend.position = c(.8, .3),
+        legend.background = element_rect(fill = "white")) #place legend in panel
+
+
+
+
+
+```
+
+
+Finally, let's have a look at the coverage
+
+```{r figure number of reads and final coverage}
+
+theme_set(theme_bw()) #set theme to black and white
+
+#relate number of reads (y-axis) to final coverage (x-axis), color according to library prep (shotgun vs. capture) and sample type, shape according to original run or resequencing
+ggplot(filter(samples_overview2022, !is.na(total_raw_reads)), 
+       aes(x = avg_depth, 
+           y = reads_posttrim, 
+           color = paste(sample_type, seq_approach), 
+           shape = sample_type)) +
+  
+  geom_line(aes(group = ID), color = "lightgrey", show.legend = FALSE) + #connect same samples
+  
+  geom_point(alpha = 0.8, aes(group = ID, size = mapped_reads)) + #add points with slight transparency
+  
+  geom_vline(xintercept = 10, linetype = "dashed") + #include vertical line to show coverage cutoff
+  
+    #scale_y_log10(breaks = scales::trans_breaks("log10", function(x) 10^x),
+   # labels = scales::trans_format("log10", scales::math_format(10^.x))) + #make y-axis logarithmic
+  
+  scale_x_log10() + #make x-axis logarithmic
+  
+  #annotation_logticks() +
+  
+  labs(x = "final mt coverage", y = "reads (after quality filtering)", 
+       size = "reads mapped\nto mtGenome", color ="", shape = "") + #adjust axis and legend labels
+  
+   scale_color_viridis_d()
+  
+```
+
+
+C-Curve
+
+```{r figure c-curve}
+theme_set(theme_bw()) #set theme to black and white
+
+#relate number of distinct reads (y-axis) to total reads (x-axis), color according to library prep (shotgun vs. capture) and sample type, shape according to original run or resequencing
+ggplot(filter(samples_overview2022, !is.na(total_raw_reads)), 
+       aes(x = mapped_reads, y = dedupl_reads, color = paste(seq_approach, sample_type), shape = seq_approach)) +
+  
+   #geom_vline(xintercept = 120000, linetype = "dashed") + #include vertical line to show plateau
+  
+  #geom_line(aes(group = Sample_No), color = "lightgrey", show.legend = FALSE) + #connect same samples
+  
+  geom_point(alpha = 0.8, aes(group = ID, size = avg_depth)) + #add points with slight transparency
+  
+  scale_x_log10() +
+  
+  scale_y_log10() +
+  
+   theme(panel.grid.minor.x = element_blank(), panel.grid.minor.y = element_blank()) + #remove x/y-axis grid lines
+  
+  labs(x = "total mapped reads", y = "distinct mapped reads", 
+       size = "Final mt coverage", color ="", shape = "") + #adjust axis and legend labels
+  
+   scale_color_viridis_d()
+  
+```
+
+
+
+
+
+
+
+
+
+plot mt coverage and st.dv.
+
+```{r mt coverage}
+theme_set(theme_bw()) #set theme to black and white
+#theme_set(dark_theme_bw()) #set theme to black background for presentations
+
+#plot final mt coverage (y-axis) including st.dev for every sample (x-axis), color according to library prep (shotgun vs. capture) and sample type, shape according to original run or resequencing
+ggplot(filter(samples_overview2022, !is.na(total_raw_reads)), aes(x = reorder(Museum_ID, avg_depth), y = avg_depth, color = paste(sample_type, seq_approach), shape = seq_approach)) +
+  
+  geom_point(aes(y=avg_depth), alpha = 0.9) +
+  
+  #geom_point(aes(y=Initial_Coverage), alpha = 0.4) +
+  
+  geom_errorbar(aes(ymin = avg_depth - Stdev_depth, ymax = avg_depth + Stdev_depth)) +
+  
+  #geom_errorbar(aes(ymin = Initial_Coverage - Initial_Coverage_Stdev, ymax = Initial_Coverage + Initial_Coverage_Stdev), alpha = 0.4) +
+  
+  geom_hline(yintercept = 10, linetype = "dashed", color = "black") + #include horizontal line to show coverage cutoff
+  
+  scale_y_continuous(trans = pseudolog10_trans, breaks = c(0, 10, 100, 1000, 10000)) +
+  
+  coord_cartesian(ylim = c(0, 10000)) +
+  
+  labs(x = "sample", y = "final mt coverage (mean+-sd)", 
+       color ="", shape = "") + #adjust axis and legend labels
+  
+  theme(axis.text.x = element_text(angle = 50, vjust = 1, hjust = 1, size = 8)) +
+  
+  scale_x_discrete(guide = guide_axis(n.dodge=2)) + #avoid overlap of x-axis labels
+  
+  
+  scale_color_viridis_d()
+
+
+```
+
+
+
+
+# GC bias
+
+get all result files from GC bias 
+
+```{r}
+listcsv <- dir(path = "data/GCbias/GC_bias_historic/", pattern = "-GCBias.txt$", full.names = TRUE) # creates the list of all the csv files in the directory
+```
+
+create matrices for results
+
+```{r}
+meanBaseQual <- matrix(NA, nrow = 100, ncol = length(listcsv))
+normCoverage <- matrix(NA, nrow = 100, ncol = length(listcsv))
+WindowGC <- matrix(NA, nrow = 100, ncol = length(listcsv))
+```
+
+read in results
+```{r}
+for(k in 1:length(listcsv)){
+  # to read in each file
+  linesGC <- readLines(listcsv[k])
+  m <- list()
+  for(i in 7:length(linesGC)-2){
+    m <- append(m, strsplit(linesGC[i], '\t'))
+  }
+  # to fill matrices
+  a <- c(rep(NA, 100))
+  b <- c(rep(NA, 100))
+  c <- c(rep(NA, 100))
+  for(i in 1:100){
+    a[i] <- as.numeric(m[[i+3]][6])
+    b[i] <- as.numeric(m[[i+3]][7])
+    c[i] <- as.numeric(m[[i+3]][5])
+  }
+  meanBaseQual[,k] <- a
+  normCoverage[,k] <- b
+  WindowGC[,k] <- c
+}
+
+avMeanBaseQual <- rowMeans(meanBaseQual)
+avNormCov <- rowMeans(normCoverage)
+avWindowGC <- rowMeans(WindowGC)
+
+sdMeanBaseQual <- c(rep(NA, 100))
+sdNormCov <- c(rep(NA, 100))
+sdWindowGC <- c(rep(NA, 100))
+for(i in 1:100){
+  sdMeanBaseQual[i] <- sd(meanBaseQual[i,])
+  sdNormCov[i] <- sd(normCoverage[i,])
+  sdWindowGC[i] <- sd(WindowGC[i,])
+}
+
+```
+
+```{r}
+# BaseQuality
+#png('results/figures/BaseQual.png', width = 2000, height = 1700, res = 300)
+plot(1:100, avMeanBaseQual[], ylab = 'MeanBaseQual', xlab = '% GC', ylim = c(0,25), type = 'l', col = 'blue', main = 'BaseQual of all genomes')
+lines(1:100, avMeanBaseQual[]+sdMeanBaseQual[], col = 'green')
+lines(1:100, avMeanBaseQual[]-sdMeanBaseQual[], col = 'green')
+legend('topleft' , legend = c('average','sd'), text.col = c('blue', 'green'), cex = 0.75, bty = 'n')
+#dev.off()
+```
+
+```{r}
+# Normalised Coverage
+#png('results/figures/NormCov.png', width = 2000, height = 1700, res = 300)
+plot(1:100, avNormCov[], ylab = 'Fraction of normalised coverage', xlab = '% GC', ylim = c(0,2.5), type = 'p', col = 'blue', main = 'Normalised Coverage of all Genomes')
+points(1:100, avNormCov[]+sdNormCov[], col = 'green')
+points(1:100, avNormCov[]-sdNormCov[], col = 'green')
+legend('topleft' , legend = c(' average',' sd'), text.col = c('blue', 'green'), cex = 0.6, bty = 'n')
+#dev.off()
+```
+
+
+
+```{r}
+#png('results/figures/GCpercent.png', width = 2000, height = 1700, res = 300)
+plot(1:100, avWindowGC[]-sdWindowGC[], ylab = 'Number of windows', xlab = '% GC', ylim = c(0,95000), type = 'l', lty = "dotted", col = 'grey', main = "%GC of 100 base windows (historic samples)")
+lines(1:100, avWindowGC[]+sdWindowGC[], col = 'grey', lty = "dotted")
+lines(1:100, avWindowGC[], col = "black")
+legend('topleft' , legend = c('average','sd'), text.col = c('black', 'grey'), cex = 0.75, bty = 'n')
+#dev.off()
+```
+
+
+
+---

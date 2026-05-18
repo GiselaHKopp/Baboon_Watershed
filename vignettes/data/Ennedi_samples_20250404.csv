@@ -1,0 +1,113 @@
+sample_id;taxon;sample_type;sample_condition;samle_storage;collection_date;collection _time;country;collection_location;collector;GPS_point;lat;lon;transfer;comment;DNAextracted;Qubit;Tapestation
+001_nohi_ds;Papio anubis;feces;2;dna-rna-shield;21.02.2025;17:05;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;y;70.4;110
+001_nohi_e;Papio anubis;feces;2;ethanol_silica;21.02.2025;17:05;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;23.02.2025;;y;52.6;72.6
+001_nohi_rl;Papio anubis;feces;2;RNALater;21.02.2025;17:05;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;;;
+002_nohi_ds;Papio anubis;feces;2;dna-rna-shield;21.02.2025;17:10;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;y;20.4;18.8
+002_nohi_e;Papio anubis;feces;2;ethanol_silica;21.02.2025;17:10;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;23.02.2025;;y;37.4;52.9
+003_nohi_ds;Papio anubis;feces;2;dna-rna-shield;21.02.2025;17:15;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;y;37.6;47.3
+003_nohi_e;Papio anubis;feces;2;ethanol_silica;21.02.2025;17:15;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;23.02.2025;;y;33.2;54
+004_nohi_ds;Papio anubis;feces;2;dna-rna-shield;21.02.2025;17:20;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;y;50.6;50.1
+004_nohi_e;Papio anubis;feces;2;ethanol_silica;21.02.2025;17:20;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;23.02.2025;;y;43.2;41.6
+005_nohi;Papio anubis;feces;2;ethanol_silica;21.02.2025;17:25;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;23.02.2025;;y;43.8;69.2
+env_001;unspecified;environmental_water;0;silica;21.02.2025;17:40;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;22.02.2025;;;;
+006_nohi;Papio anubis;feces;2;ethanol_silica;22.02.2025;09:10;Tschad;Wehe;GiselaHKopp;2;16.890864;-22.132615;23.02.2025;;y;27.6;33
+007_nohi;Papio anubis;feces;2;dna-rna-shield;22.02.2025;;Tschad;Wehe;GiselaHKopp;2;16.890864;-22.132615;;;y;55.4;67.3
+008_nohi;Erythrocebus patas;feces;3;silica;22.02.2025;;Tschad;Waïba;GiselaHKopp;3;16.830872;-22.042476;;;y;27;80.7
+009_nohi;Erythrocebus patas;feces;3;silica;22.02.2025;;Tschad;Waïba;GiselaHKopp;3;16.830872;-22.042476;;;y;14.9;3.14
+env_002;unspecified;environmental_water;;silica;22.02.2025;17:20;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;;;
+env_003;unspecified;environmental_water;;silica;22.02.2025;17:25;Tschad;Bijire;GiselaHKopp;1;17;-22.171503;;;;;
+010_nohi;Papio anubis;feces;2;ethanol_silica;23.02.2025;17:45;Tschad;Bijire;Cat Hobaiter;1;17;-22.171503;;sample lost;;;
+011_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;08:00;Tschad;Deyba_entre;GiselaHKopp;4;16.88755;-22,102,471;;;y;40.8;42.7
+012_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;08:20;Tschad;Deyba_entre;GiselaHKopp;4;16.88755;-22,102,471;;;y;6.36;7.7
+013_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;08:25;Tschad;Deyba_entre;GiselaHKopp;4;16.88755;-22,102,471;;;y;4.06;5.04
+014_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;08:40;Tschad;Deyba_entre;GiselaHKopp;4;16.88755;-22,102,471;;;y;22.6;25.6
+015_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;09:45;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;26.4;33.3
+016_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;10:05;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;11.5;22.8
+017_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;10:25;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;16.8;11.4
+018_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;10:55;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;21.4;27.5
+019_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;11:05;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;112;41
+020_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;11:05;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;31;40.2
+021_nohi;Papio anubis;feces;3;ethanol_silica;24.02.2025;11:05;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;145;29.6
+022_nohi;Papio anubis;feces;1;RNALater;24.02.2025;12:25;Tschad;Deyba;GiselaHKopp;6;16.896941;-22.154703;;;;;
+023_nohi;Papio anubis;feces;1;dna-rna-shield;24.02.2025;12:35;Tschad;Deyba;GiselaHKopp;6;16.896941;-22.154703;;;y;39.8;62.5
+024_nohi;Papio anubis;feces;1;ethanol_silica;24.02.2025;12:35;Tschad;Deyba;GiselaHKopp;6;16.896941;-22.154703;;;y;350;109
+025_nohi;Papio anubis;feces;3;dna-rna-shield;24.02.2025;10:55;Tschad;Deyba_guelta;GiselaHKopp;5;16.895384;-22.110943;;;y;58.2;24
+026_bechikele;Papio anubis;feces;2;RNALater;25.02.2025;14:40;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;;;
+027_bechikele;Papio anubis;feces;1;dna-rna-shield;25.02.2025;14:45;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;118;173
+028_bechikele;Papio anubis;feces;1;ethanol_silica;25.02.2025;14:48;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;312;131
+029_bechikele;Papio anubis;feces;1;dna-rna-shield;25.02.2025;14:50;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;173;372
+030_bechikele;Papio anubis;feces;1;ethanol_silica;25.02.2025;14:57;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;80.6;70.3
+031_bechikele;Papio anubis;feces;1;dna-rna-shield;25.02.2025;15:00;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;204;266
+032_bechikele;Papio anubis;feces;2;ethanol_silica;25.02.2025;15:30;Tschad;Bachikele_camp;GiselaHKopp;7;16.519754;-22.338558;;same territory as patas;y;164;101
+033_bechikele;Papio anubis;feces;1;RNALater;25.02.2025;16:40;Tschad;Bachikele_camp2;GiselaHKopp;8;16.519572;-22.339462;;different group to Bachikele_camp;;;
+034_bechikele;Papio anubis;feces;1;ethanol_silica;25.02.2025;16:45;Tschad;Bachikele_camp2;GiselaHKopp;8;16.519572;-22.339462;;different group to Bachikele_camp;y;52.4;40.4
+035_bechikele;Papio anubis;feces;2;dna-rna-shield;25.02.2025;16:56;Tschad;Bachikele_camp2;GiselaHKopp;8;16.519572;-22.339462;;different group to Bachikele_camp;y;83.6;188
+036_bechikele;Papio anubis;feces;2;ethanol_silica;25.02.2025;17:16;Tschad;Bachikele_camp2;GiselaHKopp;8;16.519572;-22.339462;;different group to Bachikele_camp;y;116;100
+037_bechikele;Erythrocebus patas;feces;3;ethanol_silica;26.02.2025;07:00;Tschad;Bachikele_pond;GiselaHKopp;9;16.514618;-22.339166;;foto;y;41.2;36.5
+038_bechikele;Erythrocebus patas;feces;3;dna-rna-shield;26.02.2025;07:22;Tschad;Bachikele_pond;GiselaHKopp;9;16.514618;-22.339166;;foto;y;22.6;26.4
+039_bechikele;Papio anubis;feces;1;RNALater;26.02.2025;08:44;Tschad;Bachikele_guelta;GiselaHKopp;10;16.515507;-22.340695;;adult male;;;
+040_bechikele;Papio anubis;feces;2;dna-rna-shield;26.02.2025;08:57;Tschad;Bachikele_guelta;GiselaHKopp;10;16.515507;-22.340695;;;y;55.4;84
+041_bechikele;Erythrocebus patas;feces;3;ethanol_silica;26.02.2025;11:50;Tschad;Bachikele_rock;GiselaHKopp;11;16.52148;-22.336251;;foto;y;87.4;78.9
+042_bechikele;Erythrocebus patas;feces;3;ethanol_silica;26.02.2025;12:05;Tschad;Bachikele_rock;GiselaHKopp;11;16.52148;-22.336251;;foto;y;46.8;44.3
+043_bechikele;Erythrocebus patas;feces;3;dna-rna-shield;26.02.2025;12:25;Tschad;Bachikele_rock;GiselaHKopp;11;16.52148;-22.336251;;foto;y;19.8;22.8
+044_bechikele;Erythrocebus patas;feces;3;dna-rna-shield;26.02.2025;12:30;Tschad;Bachikele_rock;GiselaHKopp;11;16.52148;-22.336251;;foto;y;33.6;51.8
+045_bechikele;unspecified;feces;2;dna-rna-shield;26.02.2025;12:45;Tschad;Bachikele_rock;GiselaHKopp;11;16.52148;-22.336251;;yellow sample with many big seeds (desert date?);y;5.78;13.8
+046_bechikele;Papio anubis;feces;1;RNALater;27.02.2025;;Tschad;Bachikele_guelta;GiselaHKopp;10;16.515507;-22.340695;;;;;
+047_bechikele;Papio anubis;feces;1;RNALater;27.02.2025;;Tschad;Bachikele_guelta;GiselaHKopp;10;16.515507;-22.340695;;;;;
+048_bechikele;Papio anubis;feces;1;RNALater;27.02.2025;;Tschad;Bachikele_guelta;GiselaHKopp;10;16.515507;-22.340695;;;;;
+049_bechikele;Erythrocebus patas;feces;1;RNALater;27.02.2025;;Tschad;Bachikele_guelta;GiselaHKopp;12;16.511944;-22.343717;;;y;110;151
+050_bechikele_ds;Erythrocebus patas;feces;1;dna-rna-shield;27.02.2025;16:00;Tschad;Bachikele_road;GiselaHKopp;13;16.529523;-22.326494;;;y;208;639
+050_bechikele_e;Erythrocebus patas;feces;1;ethanol_silica;27.02.2025;16:00;Tschad;Bachikele_road;GiselaHKopp;13;16.529523;-22.326494;02.03.2025 15:00;;y;88.8;88.6
+051_bechikele;Erythrocebus patas;feces;2;ethanol_silica;27.02.2025;16:25;Tschad;Bachikele_road;GiselaHKopp;13;16.529523;-22.326494;02.03.2025 15:00;;y;143;91.8
+052_bechikele;Erythrocebus patas;feces;3;ethanol_silica;27.02.2025;16:57;Tschad;Bachikele_road;GiselaHKopp;13;16.529523;-22.326494;02.03.2025 15:00;;y;55;61.1
+053_bechikele;Erythrocebus patas;feces;2;ethanol_silica;27.02.2025;17:03;Tschad;Bachikele_road;GiselaHKopp;13;16.529523;-22.326494;;;y;96.4;147
+054_bechikele;Erythrocebus patas;feces;3;ethanol_silica;27.02.2025;17:30;Tschad;Bachikele_camp;Cat Hobaiter;7;16.519754;-22.338558;;;y;4.48;9.49
+055_bechikele;Erythrocebus patas;feces;3;ethanol_silica;27.02.2025;17:30;Tschad;Bachikele_camp;Cat Hobaiter;7;16.519754;-22.338558;;;y;32;46.7
+056_Archei;Erythrocebus patas;feces;4;ethanol_silica;01.03.2025;09:30;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;135;199
+057_Archei;Erythrocebus patas;feces;4;dna-rna-shield;01.03.2025;09:35;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;308;275
+058_Archei;Erythrocebus patas;feces;4;ethanol_silica;01.03.2025;09:37;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;21.4;29.2
+059_Archei;Erythrocebus patas;feces;4;ethanol_silica;01.03.2025;09:45;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;44;56.9
+060_Archei;Erythrocebus patas;feces;4;dna-rna-shield;01.03.2025;09:55;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;14.6;5.53
+061_Archei;Erythrocebus patas;feces;4;ethanol_silica;01.03.2025;09:55;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;41.2;60.1
+062_Archei;Erythrocebus patas;feces;4;dna-rna-shield;01.03.2025;10:05;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;35.8;321.2
+063_Archei;Erythrocebus patas;feces;4;ethanol_silica;01.03.2025;10:00;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;37.6;39.7
+064_Archei;Erythrocebus patas;feces;4;dna-rna-shield;01.03.2025;10:15;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;;y;99.6;83.7
+066_Archei;unspecified;feces;3;dna-rna-shield;01.03.2025;10:30;Tschad;Archei_guelta;GiselaHKopp;15;16.896633;-21.774073;;appears to be same species as 0045_Bechikele;y;32.8;36.7
+065_Archei;Erythrocebus patas;feces;1;dna-rna-shield;02.03.2025;;Tschad;;Cat Hobaiter;;;;;;y;103;139
+067_Mandjo;Papio anubis;feces;2;ethanol_silica;05.03.2025;16:21;Tschad;Bogbogo;GiselaHKopp;16;;;;;y;100;93.4
+068_Mandjo;Papio anubis;feces;2;dna-rna-shield;05.03.2025;16:27;Tschad;Bogbogo;GiselaHKopp;16;;;;;y;20.2;26.1
+069_Mandjo;Papio anubis;feces;2;ethanol_silica;05.03.2025;16:28;Tschad;Bogbogo;GiselaHKopp;16;;;;;y;97.6;132
+070_Mandjo;Papio anubis;feces;2;dna-rna-shield;05.03.2025;16:30;Tschad;Bogbogo;GiselaHKopp;16;;;;;y;20.6;30.8
+071_Mandjo;Papio anubis;feces;2;dna-rna-shield;05.03.2025;16:35;Tschad;Bogbogo;GiselaHKopp;16;;;;;y;16.9;34.7
+072_Mandjo;Papio anubis;feces;1;RNALater;05.03.2025;16:40;Tschad;Bogbogo;GiselaHKopp;16;;;;;;;
+073_Mandjo;Papio anubis;feces;1;RNALater;05.03.2025;16:42;Tschad;Bogbogo;GiselaHKopp;16;;;;;;;
+074_Mandjo;Papio anubis;feces;2;ethanol_silica;05.03.2025;17:00;Tschad;Bogbogo_saline;GiselaHKopp;17;;;;;y;45.8;32.7
+075_Mandjo;Papio anubis;feces;1;ethanol_silica;05.03.2025;17:05;Tschad;Bogbogo_saline;GiselaHKopp;17;;;;;y;166;106
+076_Mandjo;Papio anubis;feces;3;ethanol_silica;06.03.2025;07:15;Tschad;Mandjo;GiselaHKopp;18;;;;;y;39.6;13.2
+077_Mandjo;Papio anubis;feces;3;dna-rna-shield;06.03.2025;08:20;Tschad;Mare_Map;GiselaHKopp;19;;;;;y;10;14.1
+078_Mandjo;Papio anubis;feces;3;ethanol_silica;06.03.2025;08:43;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;26.2;12
+079_Mandjo;Papio anubis;feces;3;ethanol_silica;06.03.2025;08:49;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;43;32.2
+080_Mandjo;Papio anubis;feces;3;dna-rna-shield;06.03.2025;08:50;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;18.7;26.3
+081_Mandjo;Papio anubis;feces;3;dna-rna-shield;06.03.2025;08:51;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;8.16;15.2
+082_Mandjo;Papio anubis;feces;3;dna-rna-shield;06.03.2025;08:58;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;11.5;23.6
+083_Mandjo;Erythrocebus patas;feces;3;ethanol_silica;06.03.2025;09:29;Tschad;Mare_Map_2;GiselaHKopp;20;;;;;y;96;87.4
+084_Mandjo;Papio anubis;feces;2;dna-rna-shield;06.03.2025;09:45;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;y;15.6;29.9
+085_Mandjo;Papio anubis;feces;2;ethanol_silica;06.03.2025;09:48;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;y;131;119
+086_Mandjo;Papio anubis;feces;2;dna-rna-shield;06.03.2025;09:50;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;y;3.2;7.46
+087_Mandjo;Papio anubis;feces;1;RNALater;06.03.2025;09:54;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;;;
+088_Mandjo;Papio anubis;feces;1;RNALater;06.03.2025;09:58;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;;;
+089_Mandjo;Papio anubis;feces;1;RNALater;06.03.2025;10:01;Tschad;Mare_Map_3;GiselaHKopp;21;;;;;;;
+090_Mandjo;Papio anubis;feces;1;dna-rna-shield;06.03.2025;16:20;Tschad;Madindaek;GiselaHKopp;22;;;;;y;5.36;13.9
+091_Mandjo;Papio anubis;feces;1;ethanol_silica;06.03.2025;16:25;Tschad;Madindaek;GiselaHKopp;22;;;;;y;63.2;65.4
+092_Mandjo;Papio anubis;feces;2;ethanol_silica;06.03.2025;16:43;Tschad;Madindaek;GiselaHKopp;22;;;;;y;40.8;27.5
+093_Mandjo;Papio anubis;feces;1;dna-rna-shield;07.03.2025;07:03;Tschad;Madindaek_2;GiselaHKopp;23;;;;;y;22;23.3
+094_Mandjo;Papio anubis;feces;1;RNALater;07.03.2025;08:49;Tschad;Aoukale;GiselaHKopp;24;;;;;;;
+095_Mandjo;Papio anubis;feces;1;dna-rna-shield;07.03.2025;08:52;Tschad;Aoukale;GiselaHKopp;24;;;;;y;26.4;41.9
+096_Mandjo;Papio anubis;feces;1;dna-rna-shield;07.03.2025;09:28;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;57.6;123
+097_Mandjo;Papio anubis;feces;1;ethanol_silica;07.03.2025;09:30;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;72;73.5
+098_Mandjo;Papio anubis;feces;1;ethanol_silica;07.03.2025;09:34;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;49;41.2
+099_Mandjo;Papio anubis;feces;1;dna-rna-shield;07.03.2025;09:35;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;140;109
+100_Mandjo;Papio anubis;feces;1;RNALater;07.03.2025;09:37;Tschad;Aoukale_2;GiselaHKopp;25;;;;;;;
+101_Mandjo;Papio anubis;feces;1;dna-rna-shield;07.03.2025;09:39;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;53.8;287
+102_Mandjo;Papio anubis;feces;1;ethanol_silica;07.03.2025;09:43;Tschad;Aoukale_2;GiselaHKopp;25;;;;;y;62.4;48
+103_Mandjo;Papio anubis;feces;1;ethanol_silica;07.03.2025;07:05;Tschad;Madindaek_2;GiselaHKopp;23;;;;;y;60.8;87.9

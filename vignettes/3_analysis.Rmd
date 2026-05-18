@@ -1,0 +1,632 @@
+---
+title: "Analysis"
+output: html_notebook
+editor_options:
+  chunk_output_type: inline
+---
+
+# Analysis
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,
+                      comment = "#>",
+                      collapse = TRUE)
+knitr::opts_knit$set(root.dir = '../')
+```
+
+load necessary packages
+
+```{r packages analysis}
+library(ape)
+library(pegas)
+library(seqinr)
+library(phylotools)
+library(Biostrings)
+library(msa)
+library(treeio)
+library(ggmap)
+library(rnaturalearth)
+library(ggspatial)
+library(rgeos)
+library(ggplot2)
+library(scales)
+library(colorBlindness)
+library(ggtree)
+library(dplyr)
+library(tidyr)
+library(viridis)
+library(ggtext)
+library(tidyverse)
+library(glue)
+```
+
+import depth data
+
+```{r import depth files}
+#get list of names of files in depth directory
+depth_list_names <- list.files("data/depth/")
+depth_list_names <- gsub('(*)(.txt)', '\\1', depth_list_names) #remove .txt extension
+
+#get list of files in depth directory
+depth_list <- list.files("data/depth/", full.names = TRUE)
+
+#read all depth files from directory into list
+depth_all <- lapply(depth_list, read.delim)
+
+#change column names
+for (i in 1:length(depth_all)) {
+  
+  names(depth_all[[i]]) <- c("refgenome", "position", "depth")
+  }
+
+#name dataframes in list by source file
+names(depth_all) <- depth_list_names
+```
+
+count frequency of depths
+```{r}
+for (i in 1:length(depth_all)) {
+  
+  dpth <- paste(names(depth_all[i]), "depth_freq", sep = "_")
+  
+  assign(dpth, depth_all[[i]]%>%
+  group_by(depth) %>%
+  summarise(n = n()) %>%
+  mutate(Freq = n/sum(n)))
+  
+}
+
+```
+
+```{r}
+
+ctoff <- data.frame()
+
+for (i in 1:length(depth_all)) {
+  
+  
+  
+  output <- depth_all[[i]]%>%
+  group_by(group = cut(depth, breaks = c(-1,2))) %>% #create 2 bins of below coverage of 3X and above
+  summarise(n = n()) %>%
+  mutate(Freq = n/sum(n)) %>%
+  mutate(Internal_ID = names(depth_all[i]))
+  
+    ctoff <- rbind(ctoff, output)
+  
+}
+
+#save as .csv
+write.csv(ctoff, "results/coverage/coverage_breadth.csv")
+
+```
+
+import mitogenome sequence data
+
+```{r import mitogenome fastas}
+#get names of fasta files and clean to have useful names of sequences for further processing
+
+fasta_list_names <- list.files("data/07_consensus_angsd/")
+fasta_list_names <- gsub('(*)(_dedupl_cns-angsd)(.fa)', '\\1', fasta_list_names) #remove _dedupl_cns-angsd.fa extension
+fasta_list_names <- gsub('(ext_L[[:alnum:]]{5,}-1_)([[:alnum:]]{1,2})(_S[[:alnum:]]{1,2}_)(P[[:alnum:]]{1,3})_(*)', 'Paris\\2_\\4', fasta_list_names)
+fasta_list_names <- gsub('map_sort_filter_PEmerge', '', fasta_list_names)
+fasta_list_names <- gsub('_finalmerge', '', fasta_list_names)
+fasta_list_names <- gsub('p[[:alnum:]]{3}saDNA', '', fasta_list_names)
+fasta_list_names <- gsub('([[:digit:]]{2,3})_._(P[[:alnum:]]{1,3})_map_sort_filter', '\\1_\\2', fasta_list_names)
+fasta_list_names <- gsub('_Roos_S[[:digit:]]{2,3}_L[[:digit:]]{3}_R1_001_', '', fasta_list_names)
+fasta_list_names <- gsub('_map_sort_filter', '', fasta_list_names)
+fasta_list_names <- gsub('_P[[:alpha:]]{3,6}_dpz_[[:alnum:]]{3}_[[:alnum:]]{4}_R1_001_', '', fasta_list_names)
+fasta_list_names <- gsub('_KoppKonstanzDPZ_[[:alnum:]]{3}_[[:alnum:]]{4}_R1_001_', '', fasta_list_names)
+fasta_list_names <- gsub('_Pham', '', fasta_list_names)
+fasta_list_names <- gsub('_Panu', '', fasta_list_names)
+fasta_list_names <- gsub('-Panubis', '', fasta_list_names)
+fasta_list_names <- gsub('p920s', '', fasta_list_names)
+
+fasta_list_names
+
+#get list of fasta files in directory
+fasta_list <- list.files("data/07_consensus_angsd/", full.names = TRUE)
+
+
+#read all fasta files from directory into list
+fasta_all <- lapply(fasta_list, seqinr::read.fasta)
+
+#change names of sequences in list
+for (i in 1:length(fasta_list)) {
+  
+  names(fasta_all[[i]]) <- fasta_list_names[i]
+
+  #save fasta files with changed sequence name to file  
+  write.fasta(sequences = fasta_all[[i]], names = fasta_list_names[i], nbchar = 80, file.out = paste("results/seq", paste(fasta_list_names[i], "fas", sep = "."), sep = "/")) 
+  
+}
+
+Papio_all_seq2 = do.call(c,fasta_all)
+
+
+
+```
+
+```{r}
+
+fasta_list2 <- list.files("results/seq/", full.names = TRUE)
+
+fasta_all2 <- lapply(fasta_list2, readDNAStringSet)
+Papio_all_seq <- do.call(c,fasta_all2)
+Papio_all_seq
+```
+
+check the number of Ns in the sequences
+
+```{r}
+Papio_all_seq_N <- letterFrequency(Papio_all_seq, "N", as.prob = TRUE)
+Papio_all_seq_names <- as.matrix(names(Papio_all_seq))
+
+Papio_all_seq_Ncontent <- cbind(Papio_all_seq_names, Papio_all_seq_N)
+```
+
+
+subset to only include sequences with sufficient quality
+
+```{r}
+select_seq <- c("762_PaE", "763_Ph", "769_PaE", "776_PaW2", "777_PaW2", "778_PaW2", "780_PaW1", 
+               "781_PaW1", "782_Ph", "783_PaE", "784_PaE", "785_PaE", "Berlin779_PaW1", "Mummy787_Ph", "Paris10_PaE", "Paris13_PaE",
+               "Paris14_PaE", "Paris2_PaE", "Paris9_PaE", "SMNS764_PaE", "SMNS766_PaE", "SMNS767_Ph", "SMNS768_PaE")
+
+Papio_select_seq <- Papio_all_seq[select_seq]
+
+Papio_select_seq
+```
+
+
+
+import reference mitogenomes
+
+```{r}
+list_refmitogenomes <- list.files("data/ref_mitogenomes/", full.names = TRUE)
+
+fasta_refmitogenomes <- lapply(list_refmitogenomes, readDNAStringSet)
+
+Papio_ref_seq <- do.call(c, fasta_refmitogenomes)
+Papio_ref_seq
+```
+
+combine reference mitogenomes and new sequences
+
+```{r}
+Papio_seq <- c(Papio_ref_seq, Papio_select_seq)
+Papio_seq
+```
+
+
+
+```{r}
+All_Papio_Seqs_align <- msa(Papio_seq, method = "Muscle", type = "dna", verbose = TRUE)
+```
+
+```{r}
+All_Papio_Seqs_align
+```
+
+```{r}
+save(All_Papio_Seqs_align, file="results/align/All_Papio_Seqs_align.RData")
+
+```
+
+
+```{r}
+alignment2Fasta <- function(alignment, filename) {
+  sink(filename)
+
+  n <- length(rownames(alignment))
+  for(i in seq(1, n)) {
+    cat(paste0('>', rownames(alignment)[i]))
+    cat('\n')
+    the.sequence <- toString(unmasked(alignment)[[i]])
+    cat(the.sequence)
+    cat('\n')  
+  }
+
+  sink(NULL)
+}
+```
+
+```{r}
+alignment2Fasta(All_Papio_Seqs_align, "results/align/all_Papio.fasta")
+```
+
+restrict data to only the northeast
+
+```{r}
+select_seq_NE <- c("762_PaE", "763_Ph", "769_PaE", "782_Ph", "783_PaE", "784_PaE", "785_PaE","Mummy787_Ph",
+                   "Paris10_PaE","Paris2_PaE", "Paris9_PaE", "SMNS764_PaE", "SMNS766_PaE", "SMNS767_Ph",
+                   "SMNS768_PaE")
+
+select_refMito_NE <- c("MG787545.1 Papio anubis mitochondrion, complete genome", 
+                       "MT279062.1 Papio anubis voucher aDNA99 mitochondrion, complete genome", 
+                       "MT279061.1 Papio anubis voucher aDNA98 mitochondrion, complete genome", 
+                       "JX946199.2 Papio cynocephalus isolate north mitochondrion, complete genome", 
+                       "JX946201.2 Papio hamadryas mitochondrion, complete genome", 
+                       "JX946196.2 Papio anubis isolate east mitochondrion, complete genome", 
+                       "MT279063.1 Papio hamadryas voucher aDNA100 mitochondrion, complete genome")
+
+Papio_select_seq_NE <- Papio_all_seq[select_seq_NE]
+
+Papio_ref_seq_NE <- Papio_ref_seq[select_refMito_NE]
+
+Papio_seq_NE <- c(Papio_ref_seq_NE, Papio_select_seq_NE)
+Papio_seq_NE
+
+Papio_Seqs_align_NE <- msa(Papio_seq_NE, method = "Muscle", type = "dna", verbose = TRUE)
+
+save(Papio_Seqs_align_NE, file="results/align/Papio_Seqs_align_NE.RData")
+
+alignment2Fasta(Papio_Seqs_align_NE, "results/align/Papio_NE.fasta")
+
+```
+
+
+## Analysis 1
+
+Visualize tree inferred with IQtree
+
+read ML tree in newick format
+```{r}
+MLtree <- read.tree("results/tree/Papio_all.contree")
+MLtree
+```
+
+read Bayesian tree from output
+
+```{r}
+BItree <- read.nexus("results/tree/all_Papio.nex.con.tre")
+BItree
+BItree2 <- read.mrbayes("results/tree/all_Papio.nex.con.tre")
+```
+
+
+remove outgroup from tree
+
+```{r}
+outgroup <- c("T.gelada", "P.cyn-Udzungwa")
+
+MLtree_Papio <- drop.tip(MLtree, outgroup, trim.internal = TRUE)
+BItree_Papio <- drop.tip(BItree, outgroup, trim.internal = TRUE)
+BItree2_Papio <- drop.tip(BItree2, outgroup, trim.internal = TRUE)
+```
+
+
+
+explore and find node numbers
+
+```{r}
+png("iqtree.png", width = 1000, height = 1000)
+ggplot(MLtree_Papio) + geom_tiplab() + geom_tree() + theme_tree() + geom_text(aes(x,y,label=node))
+dev.off()
+```
+
+find nodes with support below 95%
+
+```{r}
+#png("iqtree-nodes.png", width = 1000, height = 1000)
+ggplot(MLtree_Papio) + geom_tiplab() + geom_tree() + theme_tree() + geom_nodelab(size = 3, col= "red", nudge_x=0.001) + geom_treescale() #+ geom_text(aes(x,y,label=node))
+#dev.off()
+```
+plot ML tree
+
+```{r}
+png("results/figures/iqtree-labeled.png", width = 1000, height = 1000)
+ggtree(MLtree_Papio) + 
+  xlim(NA, 0.053) + #extend righthand margin to fit all labels
+  geom_tiplab(aes(subset=(node!=19)), align=TRUE, linetype='dotted', linesize=.3, size = 6) +
+  geom_tiplab(aes(subset=(node==19)),align=TRUE, linetype='dotted', linesize=.3, size = 6, color = "black", fontface = 2) + #highlight mummy 
+  theme_tree() + 
+  geom_treescale(offset=-1, x=-0.0001, fontsize = 6) + 
+  
+    #geom_text(aes(x,y,label=node)) + #nodelabels to adjust figure
+# label clades
+  geom_cladelabel(44, 'A', fontsize=8, color='burlywood', offset=0.0156) +
+  geom_cladelabel(87, 'B', fontsize=8, color='gold2', offset=0.0209) +
+  geom_cladelabel(41, 'C', fontsize=8, color='darkorange', offset=0.02375) +
+  geom_cladelabel(40, 'H', fontsize=8, color='yellowgreen', offset=0.02155) +
+  geom_cladelabel(80, 'D', fontsize=8, color='chartreuse', offset=0.0132) +
+  geom_cladelabel(75, 'E', fontsize=8, color='red', offset=0.015) +
+  geom_cladelabel(76, 'F', fontsize=8, color='forestgreen', offset=0.0129) +
+  geom_cladelabel(70, 'K', fontsize=8, color='mediumseagreen', offset=0.01335) + #
+  geom_cladelabel(49, 'J', fontsize=8, color='darkcyan', offset=0.014) +
+  geom_cladelabel(54, 'G1', fontsize=8, color='darkmagenta', offset=0.0166) +
+  geom_cladelabel(65, 'G3-Y', fontsize=8, color='dodgerblue4', offset=0.01475) +
+  geom_cladelabel(63, 'G3-Z', fontsize=8, color='blue3', offset=0.01635) +
+  geom_cladelabel(57, 'G3-X', fontsize=8, color='midnightblue', offset=0.01595) +
+  #geom_cladelabel(42, 'Northern clade', fontsize=3, color='darkgrey', offset=0.051) +
+  
+  # highlight clades
+  geom_hilight(node = 44, fill='burlywood', alpha=0.25, extend=0.0157) +
+  geom_hilight(node = 87, fill='gold2', alpha=0.25, extend=0.02075) +
+  geom_hilight(node = 41, fill='darkorange', alpha=0.25, extend=0.02375) +
+  geom_hilight(node = 40, fill='yellowgreen', alpha=0.25, extend=0.02155) +
+  geom_hilight(node = 80, fill='chartreuse', alpha=0.25, extend=0.01325) +
+  geom_hilight(node = 75, fill='red', alpha=0.25, extend=0.01505) +
+  geom_hilight(node = 76, fill='forestgreen', alpha=0.25, extend=0.013) +
+  geom_hilight(node = 70, fill='mediumseagreen', alpha=0.25, extend=0.01335) + 
+  geom_hilight(node = 49, fill='darkcyan', alpha=0.25, extend=0.01405) +
+  geom_hilight(node = 54, fill='darkmagenta', alpha=0.25, extend=0.0166) +
+  geom_hilight(node = 65, fill='dodgerblue4', alpha=0.25, extend=0.01475) +
+  geom_hilight(node = 63, fill='blue3', alpha=0.25, extend=0.01635) +
+  geom_hilight(node = 57, fill='midnightblue', alpha=0.25, extend=0.01595) +
+  
+
+  
+  # highlight nodes with support below 95%
+  geom_nodepoint(aes(subset=(node==46)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==85)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==82)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==74)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==78)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==49)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==52)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==66)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==56)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==57)), shape=21, size=4, fill="grey") +
+     # highlight mitogenomes that were created in this study
+  #geom_tippoint(aes(subset=(node==23)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==24)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==37)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==34)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==35)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==29)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==30)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==31)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==33)), shape="*", size=6) +
+  geom_tippoint(aes(subset=(node==1)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==2)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==6)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==18)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==19)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==20)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==22)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==15)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==16)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==17)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==8)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==13)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==11)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==9)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==10)), shape="*", size=8) 
+   
+#rotate(tree_view = NULL, 49)
+#rotate(tree_view = NULL, 76)
+#rotate(tree_view = NULL, 80)
+#rotate(tree_view = NULL, 68)
+#rotate(tree_view = NULL, 61)
+#rotate(tree_view = NULL, 67)
+
+
+
+dev.off()
+```
+
+plot Bayesian tree
+
+```{r}
+
+
+#explore and find node numbers
+#png("Bayestree-nodenumbers.png", width = 1000, height = 1000)
+ggplot(BItree2_Papio) + geom_tiplab() + geom_tree() + theme_tree() + geom_text(aes(x,y,label=node))
+#dev.off()
+```
+find nodes with support below 95%
+
+```{r}
+prob_percent <- BItree2_Papio[,"prob_percent"]
+print(prob_percent)
+```
+
+```{r}
+png("results/figures/BItree-labeled.png", width = 1000, height = 1000)
+ggtree(BItree2_Papio) + 
+  xlim(NA, 0.055) + #extend righthand margin to fit all labels
+  geom_tiplab(aes(subset=(node!=14)), align=TRUE, linetype='dotted', linesize=.3, size = 6) +
+  geom_tiplab(aes(subset=(node==14)),align=TRUE, linetype='dotted', linesize=.3, size = 6, color = "black", fontface = 2) + #highlight mummy 
+  theme_tree() + 
+  geom_treescale(offset=-1, x=-0.0001, fontsize = 6) + 
+  
+  
+  # label clades
+   geom_cladelabel(40, 'A', fontsize=8, color='burlywood', offset=0.0177) +
+  geom_cladelabel(87, 'B', fontsize=8, color='gold2', offset=0.02195) +
+  geom_cladelabel(42, 'C', fontsize=8, color='darkorange', offset=0.0248) +
+  geom_cladelabel(41, 'H', fontsize=8, color='yellowgreen', offset=0.02295) +
+  geom_cladelabel(80, 'D', fontsize=8, color='chartreuse', offset=0.0145) +
+  geom_cladelabel(75, 'E', fontsize=8, color='red', offset=0.01625) +
+  geom_cladelabel(76, 'F', fontsize=8, color='forestgreen', offset=0.01415) +
+  geom_cladelabel(70, 'K', fontsize=8, color='mediumseagreen', offset=0.01465) +
+  geom_cladelabel(49, 'J', fontsize=8, color='darkcyan', offset=0.01528) +
+  geom_cladelabel(54, 'G1', fontsize=8, color='darkmagenta', offset=0.01785) +
+  geom_cladelabel(57, 'G3-X', fontsize=8, color='midnightblue', offset=0.017) +
+  geom_cladelabel(65, 'G3-Y', fontsize=8, color='dodgerblue4', offset=0.01585) +
+  geom_cladelabel(63, 'G3-Z', fontsize=8, color='blue3', offset=0.01745) +
+  
+  
+  # highlight clades
+  geom_hilight(node = 40, fill='burlywood', alpha=0.25, extend=0.01755) +
+  geom_hilight(node = 87, fill='gold2', alpha=0.25, extend=0.0218) +
+  geom_hilight(node = 42, fill='darkorange', alpha=0.25, extend=0.02475) +
+  geom_hilight(node = 41, fill='yellowgreen', alpha=0.25, extend=0.0228) +
+  geom_hilight(node = 80, fill='chartreuse', alpha=0.25, extend=0.01435) +
+  geom_hilight(node = 75, fill='red', alpha=0.25, extend=0.0161) +
+  geom_hilight(node = 76, fill='forestgreen', alpha=0.25, extend=0.014) +
+  geom_hilight(node = 70, fill='mediumseagreen', alpha=0.25, extend=0.0145) +
+  geom_hilight(node = 49, fill='darkcyan', alpha=0.25, extend=0.01518) +
+  geom_hilight(node = 54, fill='darkmagenta', alpha=0.25, extend=0.0177) +
+  geom_hilight(node = 57, fill='midnightblue', alpha=0.25, extend=0.01685) +
+  geom_hilight(node = 65, fill='dodgerblue4', alpha=0.25, extend=0.0157) +
+  geom_hilight(node = 63, fill='blue3', alpha=0.25, extend=0.0173) +
+  
+  # highlight nodes with support below 95%
+  geom_nodepoint(aes(subset=(node==46)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==49)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==56)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==66)), shape=21, size=4, fill="grey") +
+  geom_nodepoint(aes(subset=(node==74)), shape=21, size=4, fill="grey") +
+  
+ # highlight mitogenomes that were created in this study
+  #geom_tippoint(aes(subset=(node==23)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==24)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==37)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==34)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==35)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==29)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==30)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==31)), shape="*", size=6) +
+  #geom_tippoint(aes(subset=(node==33)), shape="*", size=6) +
+  geom_tippoint(aes(subset=(node==20)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==12)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==19)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==22)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==7)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==10)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==9)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==8)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==17)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==15)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==14)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==13)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==6)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==2)), shape="*", size=8) +
+  geom_tippoint(aes(subset=(node==1)), shape="*", size=8) 
+
+#rotate(tree_view = NULL, 44)
+#rotate(tree_view = NULL, 48)
+#rotate(tree_view = NULL, 58)
+#rotate(tree_view = NULL, 62)
+#rotate(tree_view = NULL, 64)
+#rotate(tree_view = NULL, 65)
+dev.off()
+```
+
+
+
+#Plot tree
+
+
+
+## Analysis 2
+Create haplotype network
+
+```{r haplotype network}
+
+Mitogenomes_NE <- fasta2DNAbin("results/seq/Papio_NE.fasta")
+str(Mitogenomes_NE)
+
+#convert DNA sequence data into haplotypes
+Haplotypes <- haplotype(Mitogenomes_NE)
+Haplotypes
+# replace sequence names with haplotype names
+rownames(Haplotypes)<- names(Mitogenomes_NE)
+
+Haplonet <- haploNet(Haplotypes, getProb = FALSE)
+
+#plot 
+plot(Haplonet, scale.ratio=10, cex=1,show.mutation=0)
+```
+
+
+
+
+
+## Analysis 2
+plot geographic distribution of clades
+
+```{r plot geographic distribution of clades}
+
+##load data overview
+#load("data_overview.RData")
+#str(data_overview)
+
+NE_Geodata <- read.csv("vignettes/data/data_geography_dloop_north.csv", header = TRUE, sep = ";", as.is = TRUE)
+
+#extract necessary columns
+#geographyvars <- names(data_overview) %in% c("Sample_No", "mtClade", "Taxon", "Latitude", "Longitude")
+#data_geography <- data_overview[geographyvars]
+str(NE_Geodata)
+
+#exclude samples with missing geoprovenance and mitochondrial clade
+NE_Geodata <- NE_Geodata[!is.na(NE_Geodata$Latitude),]
+#data_geography$mtClade[data_geography$mtClade == ""] <- NA
+#data_geography <- data_geography[!is.na(data_geography$mtClade),]
+#data_geography$source <- "this study"
+#str(data_geography)
+
+#add data from published mtgenomes (northern lineage only)
+#data_geography_published <- read.csv("data/data_geography_published_north.csv", header = TRUE, sep = ";", as.is = TRUE)
+#str(data_geography_published)
+
+#data_geography_total <- rbind(data_geography, data_geography_published)
+
+
+#load map data
+world <- rnaturalearth::ne_countries(scale = "medium", returnclass = "sf")
+
+##could include species distribution
+#geographic distribution of Papio hamadryas##########################################################
+##layer of data for species range from IUCN red list shape file, downloaded xx.xx.xxxx
+
+#Papiohamadryas <- rgdal::readOGR("CleanData/shapefiles/GuineababoonDistribution/data_0.shp")
+##> OGR data source with driver: ESRI Shapefile 
+##> Source: "C:\Users\Gisela\ownCloud\Projects\Westbaboons\Westbaboons_Notebook\CleanData\shapefiles\GuineababoonDistribution\data_0.shp", layer: "data_0"
+#> with 1 features
+#> It has 15 fields
+#> Integer64 fields read as strings:  PRESENCE ORIGIN SEASONAL YEAR
+#summary(Papiohamadryas)
+##convert shapefile
+#hamadryasbaboon_Distribution <- ggplot2::fortify(Papiohamadryas)
+
+#define zoom level using make_bbox function
+baboonbox <- ggmap::make_bbox(lon = NE_Geodata$Longitude, lat = NE_Geodata$Latitude, f = 0.3)
+baboonbox
+
+
+#plot map in zoom level
+
+ggplot() +
+  borders("world", colour = "darkgrey", fill = "beige") +
+  theme(panel.background = element_rect(fill = "black", colour = "black"),
+        plot.background = element_rect(fill = "black", colour = "black"),
+        panel.grid.major = element_blank(), 
+        panel.grid.minor = element_blank(),
+        axis.text.x = element_text(color = "grey"),
+        axis.text.y = element_text(color = "grey"),
+        axis.title.x = element_text(color = "grey"),
+        axis.title.y = element_text(color = "grey"),
+        axis.ticks.x = element_line(color = "grey"),
+        axis.ticks.y = element_line(color = "grey")) +
+  geom_sf() +
+  labs( x = "Longitude", y = "Latitude") +
+  coord_sf(xlim = c(baboonbox[1], baboonbox[3]), ylim = c(baboonbox[2], baboonbox[4]+10), expand = FALSE) +
+  #annotation_scale(location = "bl", width_hint = 0.5) +
+  #annotation_north_arrow(location = "bl", which_north = "true", 
+   #                      pad_x = unit(0.75, "in"), pad_y = unit(0.5, "in"),
+    #                     style = north_arrow_fancy_orienteering) +
+ 
+#plot mitogenomes on map
+  geom_point(data = NE_Geodata,
+             mapping = aes(alpha = 0.5, x = Longitude, y = Latitude, color = GeoCluster), size = 3) +
+    scale_color_manual(values = c("#ff00cc", "#00ffff", "#3f9999", "#d7ff2a", "#5500d4", "#7f3f00", "#969600", "#37c837", "#ffcc00")) +
+  geom_point(data = subset(NE_Geodata, mtClade %in% "G3a"), mapping = aes(x = Longitude, y = Latitude), shape = 4, color = "white") 
+  
+  
+  #to check sample labels
+  #geom_text(data = data_geography_total, 
+            #aes(x = Longitude, y = Latitude, label = Sample_No), hjust = .5, vjust = -.5)
+
+ggsave()
+
+
+```
+
+
+
+
+---

@@ -1,0 +1,1332 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=659;
+	taxlabels
+	762_PaE
+	SMNS768_PaE
+	774_PaE
+	Paris2_PaE
+	783_PaE
+	769_PaE
+	'AY247464.1_Papio_hamadryas_hamadryas_Abh64_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247449.1_Papio_hamadryas_hamadryas_Abh26_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247477.1_Papio_hamadryas_hamadryas_Abh146_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247455.1_Papio_hamadryas_hamadryas_Abh41_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247456.1_Papio_hamadryas_hamadryas_Abh42_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247457.1_Papio_hamadryas_hamadryas_Abh45_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247472.1_Papio_hamadryas_hamadryas_Abh87_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247473.1_Papio_hamadryas_hamadryas_Abh94_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247480.1_Papio_hamadryas_hamadryas_Abh169_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247489.1_Papio_hamadryas_hamadryas_Abh202_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247501.1_Papio_hamadryas_hamadryas_Abh250_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247503.1_Papio_hamadryas_hamadryas_Abh264_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247507.1_Papio_hamadryas_hamadryas_Abh280_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247509.1_Papio_hamadryas_hamadryas_Abh285_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247497.1_Papio_hamadryas_hamadryas_Abh238_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247500.1_Papio_hamadryas_hamadryas_Abh249_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247474.1_Papio_hamadryas_hamadryas_Abh98_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247512.1_Papio_hamadryas_hamadryas_Abh291_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247478.1_Papio_hamadryas_hamadryas_Abh152_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247519.1_Papio_hamadryas_hamadryas_Bah6_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247510.1_Papio_hamadryas_hamadryas_Abh286_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247511.1_Papio_hamadryas_hamadryas_Abh288_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247476.1_Papio_hamadryas_hamadryas_Abh144_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247481.1_Papio_hamadryas_hamadryas_Abh178_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247475.1_Papio_hamadryas_hamadryas_Abh142_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247448.1_Papio_hamadryas_hamadryas_Abh25_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247469.1_Papio_hamadryas_hamadryas_Abh73_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247518.1_Papio_hamadryas_hamadryas_Bah5_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247528.1_Papio_hamadryas_hamadryas_Ba17_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247471.1_Papio_hamadryas_hamadryas_Abh83_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247504.1_Papio_hamadryas_hamadryas_Abh266_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247532.1_Papio_hamadryas_hamadryas_Tif2_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247541.1_Papio_hamadryas_hamadryas_Tif13_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247542.1_Papio_hamadryas_hamadryas_Tif14_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247543.1_Papio_hamadryas_hamadryas_Tif15_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247535.1_Papio_hamadryas_hamadryas_Tif5_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247536.1_Papio_hamadryas_hamadryas_Tif7_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247537.1_Papio_hamadryas_hamadryas_Tif9_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247539.1_Papio_hamadryas_hamadryas_Tif11_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247508.1_Papio_hamadryas_hamadryas_Abh282_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247443.1_Papio_hamadryas_hamadryas_Abh20_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247468.1_Papio_hamadryas_hamadryas_Abh72_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247479.1_Papio_hamadryas_hamadryas_Ab164_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247450.1_Papio_hamadryas_hamadryas_Abh27_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247451.1_Papio_hamadryas_hamadryas_Abh28_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247452.1_Papio_hamadryas_hamadryas_Abh29_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247513.1_Papio_hamadryas_hamadryas_Abh298_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247458.1_Papio_hamadryas_hamadryas_Abh49_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247467.1_Papio_hamadryas_hamadryas_Abh71_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247495.1_Papio_hamadryas_hamadryas_Abh216_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247498.1_Papio_hamadryas_hamadryas_Abh245_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247544.1_Papio_hamadryas_hamadryas_Tif16_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247545.1_Papio_hamadryas_hamadryas_Tif17_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247549.1_Papio_hamadryas_hamadryas_Akl4_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247550.1_Papio_hamadryas_hamadryas_Akl5_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247551.1_Papio_hamadryas_hamadryas_Akl6_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247470.1_Papio_hamadryas_hamadryas_Abh79_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247493.1_Papio_hamadryas_hamadryas_Abh210_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247494.1_Papio_hamadryas_hamadryas_Abh214_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247505.1_Papio_hamadryas_hamadryas_Abh277_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247506.1_Papio_hamadryas_hamadryas_Abh279_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247546.1_Papio_hamadryas_hamadryas_Akl1_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247514.1_Papio_hamadryas_hamadryas_Abh300_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247515.1_Papio_hamadryas_hamadryas_Abh304_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247516.1_Papio_hamadryas_hamadryas_Bah1_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247520.1_Papio_hamadryas_hamadryas_Bah8_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247521.1_Papio_hamadryas_hamadryas_Bah10_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247540.1_Papio_hamadryas_hamadryas_Tif12_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247525.1_Papio_hamadryas_hamadryas_Bah14_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247526.1_Papio_hamadryas_hamadryas_Bah15_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247463.1_Papio_hamadryas_hamadryas_Abh63_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247461.1_Papio_hamadryas_hamadryas_Abh57_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247524.1_Papio_hamadryas_hamadryas_Bah13_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247517.1_Papio_hamadryas_hamadryas_Bah4_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247454.1_Papio_hamadryas_hamadryas_Abh32_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247462.1_Papio_hamadryas_hamadryas_Abh58_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247465.1_Papio_hamadryas_hamadryas_Abh68_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247482.1_Papio_hamadryas_hamadryas_Abh183_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247523.1_Papio_hamadryas_hamadryas_Bah12_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247466.1_Papio_hamadryas_hamadryas_Abh70_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247483.1_Papio_hamadryas_hamadryas_Abh185_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247484.1_Papio_hamadryas_hamadryas_Abh187_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247485.1_Papio_hamadryas_hamadryas_Abh188_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247486.1_Papio_hamadryas_hamadryas_Abh197_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247522.1_Papio_hamadryas_hamadryas_Bah11_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247491.1_Papio_hamadryas_hamadryas_Abh205_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247492.1_Papio_hamadryas_hamadryas_Abh209_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247502.1_Papio_hamadryas_hamadryas_Abh253_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247496.1_Papio_hamadryas_hamadryas_Abh219_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247499.1_Papio_hamadryas_hamadryas_Abh248_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247490.1_Papio_hamadryas_hamadryas_Abh203_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247487.1_Papio_hamadryas_hamadryas_Abh198_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247488.1_Papio_hamadryas_hamadryas_Abh199_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247538.1_Papio_hamadryas_hamadryas_Tif10_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247529.1_Papio_hamadryas_hamadryas_Bah18_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247531.1_Papio_hamadryas_hamadryas_Tif1_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'MG787545.1'[&Description="Papio anubis mitochondrion, complete genome"]
+	'MT279062.1'[&Description="Papio anubis voucher aDNA99 mitochondrion, complete genome"]
+	'MT279061.1'[&Description="Papio anubis voucher aDNA98 mitochondrion, complete genome"]
+	782_Ph
+	Paris10_PaE
+	784_PaE
+	'JX946199.2'[&Description="Papio cynocephalus isolate north mitochondrion, complete genome"]
+	785_PaE
+	Paris9_PaE
+	'MT279063.1'[&Description="Papio hamadryas voucher aDNA100 mitochondrion, complete genome"]
+	SMNS764_PaE
+	763_Ph
+	'JX946196.2'[&Description="Papio anubis isolate east mitochondrion, complete genome"]
+	Mummy787_Ph
+	SMNS767_Ph
+	SMNS766_PaE
+	'JX946201.2'[&Description="Papio hamadryas mitochondrion, complete genome"]
+	SMNS765_Ph
+	'AY247459.1_Papio_hamadryas_hamadryas_Abh50_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247446.1_Papio_hamadryas_hamadryas_Abh23_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247547.1_Papio_hamadryas_hamadryas_Akl2_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247447.1_Papio_hamadryas_hamadryas_Abh24_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247445.1_Papio_hamadryas_hamadryas_Abh22_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247460.1_Papio_hamadryas_hamadryas_Abh51_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247444.1_Papio_hamadryas_hamadryas_Abh21_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247453.1_Papio_hamadryas_hamadryas_Abh31_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247527.1_Papio_hamadryas_hamadryas_Bah16_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247534.1_Papio_hamadryas_hamadryas_Tif4_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247530.1_Papio_hamadryas_hamadryas_Bah23_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247548.1_Papio_hamadryas_hamadryas_Akl3_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'AY247533.1_Papio_hamadryas_hamadryas_Tif3_dloop'[&Created=Thu Sep 08 18:12:44 CEST 2022]
+	'KF693013.1_Papio_hamadryas_317PHGer_dloop'
+	'KF693096.1_Papio_hamadryas_1597PHDad_dloop'
+	'KF693097.1_Papio_hamadryas_1599PHDad_dloop'
+	'KF693098.1_Papio_hamadryas_1593PHDad_dloop'
+	'KF693094.1_Papio_hamadryas_1603PHDad_dloop'
+	'KF693095.1_Papio_hamadryas_1598PHDad_dloop'
+	'KM267329.1_Papio_hamadryas_1605PHDad_dloop'
+	'KF693076.1_Papio_hamadryas_118PHDhi_dloop'
+	'KF693036.1_Papio_hamadryas_Abh068_dloop'
+	'KF693047.1_Papio_hamadryas_Akl006_dloop'
+	'KF693048.1_Papio_hamadryas_Bah002_dloop'
+	'KF693093.1_Papio_hamadryas_1604PHDad_dloop'
+	'KM267328.1_Papio_hamadryas_1601PHDad_dloop'
+	'KF693089.1_Papio_hamadryas_1594PHDad_dloop'
+	'KF693090.1_Papio_hamadryas_1596PHDad_dloop'
+	'KF693091.1_Papio_hamadryas_1600PHDad_dloop'
+	'KF693092.1_Papio_hamadryas_1602PHDad_dloop'
+	'KF693056.1_Papio_hamadryas_Bah014_dloop'
+	'KF693057.1_Papio_hamadryas_Bah015_dloop'
+	'KF693050.1_Papio_hamadryas_Bah004_dloop'
+	'KF693068.1_Papio_hamadryas_Tif010_dloop'
+	'KF693083.1_Papio_hamadryas_417PHBu_dloop'
+	'KF693084.1_Papio_hamadryas_418PHBuL_dloop'
+	'KF693055.1_Papio_hamadryas_Bah012_dloop'
+	'KF693059.1_Papio_hamadryas_Bah019_dloop'
+	'KF693060.1_Papio_hamadryas_Bah021_dloop'
+	'KF693061.1_Papio_hamadryas_Bah022_dloop'
+	'KF693029.1_Papio_hamadryas_Abh046_dloop'
+	'KF693032.1_Papio_hamadryas_Abh056_dloop'
+	'KF693034.1_Papio_hamadryas_Abh063_dloop'
+	'KF693043.1_Papio_hamadryas_Abh095_dloop'
+	'KF693046.1_Papio_hamadryas_Akl005_dloop'
+	'KF693045.1_Papio_hamadryas_Akl004_dloop'
+	'KF693049.1_Papio_hamadryas_Bah003_dloop'
+	'KF693051.1_Papio_hamadryas_Bah005_dloop'
+	'KF693052.1_Papio_hamadryas_Bah006_dloop'
+	'KF693058.1_Papio_hamadryas_Bah016_dloop'
+	'KF693063.1_Papio_hamadryas_Tif002_dloop'
+	'KF693064.1_Papio_hamadryas_Tif005_dloop'
+	'KF693066.1_Papio_hamadryas_Tif007_dloop'
+	'KF693069.1_Papio_hamadryas_Tif013_dloop'
+	'KF693070.1_Papio_hamadryas_Tif014_dloop'
+	'KF693071.1_Papio_hamadryas_Tif015_dloop'
+	'KF693073.1_Papio_hamadryas_Tif019_dloop'
+	'KF693074.1_Papio_hamadryas_Tif022_dloop'
+	'KF693026.1_Papio_hamadryas_Abh027_dloop'
+	'KF693027.1_Papio_hamadryas_Abh030_dloop'
+	'KF693030.1_Papio_hamadryas_Abh049_dloop'
+	'KF693031.1_Papio_hamadryas_Abh055_dloop'
+	'KF693033.1_Papio_hamadryas_Abh060_dloop'
+	'KF693038.1_Papio_hamadryas_Abh078_dloop'
+	'KF693039.1_Papio_hamadryas_Abh085_dloop'
+	'KF693040.1_Papio_hamadryas_Abh086_dloop'
+	'KF693044.1_Papio_hamadryas_Akl001_dloop'
+	'KF693053.1_Papio_hamadryas_Bah009_dloop'
+	'KF693054.1_Papio_hamadryas_Bah010_dloop'
+	'KF693062.1_Papio_hamadryas_Tif001_dloop'
+	'KF693065.1_Papio_hamadryas_Tif006_dloop'
+	'KF693067.1_Papio_hamadryas_Tif008_dloop'
+	'KF693072.1_Papio_hamadryas_Tif017_dloop'
+	'KF693075.1_Papio_hamadryas_117PHDhi_dloop'
+	'KF693077.1_Papio_hamadryas_119PHDhi_dloop'
+	'KF693081.1_Papio_hamadryas_415PHBuH_dloop'
+	'KM267332.1_Papio_hamadryas_DW167PHSab_dloop'
+	'KJ809047.1_Papio_hamadryas_B2_3_dloop'
+	'KJ809060.1_Papio_hamadryas_B1_Fred_dloop'
+	'KJ809061.1_Papio_hamadryas_B1_Lila_dloop'
+	'KJ809062.1_Papio_hamadryas_B1_Sara_dloop'
+	'KJ809063.1_Papio_hamadryas_B1_Tracy_dloop'
+	'KJ808833.1_Papio_hamadryas_B1_Carot_dloop'
+	'KJ808834.1_Papio_hamadryas_B1_DJ_dloop'
+	'KJ808835.1_Papio_hamadryas_B1_Donald_dloop'
+	'KJ808836.1_Papio_hamadryas_B1_Obama_dloop'
+	'KJ808837.1_Papio_hamadryas_B1_Pat_dloop'
+	'KJ808838.1_Papio_hamadryas_B1_Sony_dloop'
+	'KJ808839.1_Papio_hamadryas_B1_Stalker_dloop'
+	'KJ808840.1_Papio_hamadryas_B1_Stril_dloop'
+	'KJ808841.1_Papio_hamadryas_B1_Tommos_dloop'
+	'KJ808842.1_Papio_hamadryas_B1_Wazza_dloop'
+	'KJ808843.1_Papio_hamadryas_B3_30_dloop'
+	'KJ808844.1_Papio_hamadryas_B3_34_dloop'
+	'KJ808845.1_Papio_hamadryas_B4_10_dloop'
+	'KJ808846.1_Papio_hamadryas_B4_35_dloop'
+	'KJ808847.1_Papio_hamadryas_B4_9_dloop'
+	'KJ808848.1_Papio_hamadryas_B5_1_dloop'
+	'KJ808849.1_Papio_hamadryas_B5_9_dloop'
+	'KF693009.1_Papio_hamadryas_313PHGer_dloop'
+	'KF693014.1_Papio_hamadryas_318PHGer_dloop'
+	'KF693008.1_Papio_hamadryas_312PHGer_dloop'
+	'KF693011.1_Papio_hamadryas_315PHGer_dloop'
+	'KF693017.1_Papio_hamadryas_321PHMie_dloop'
+	'KF693022.1_Papio_hamadryas_326PHMie_dloop'
+	'KJ809064.1_Papio_hamadryas_B1_Edwina_dloop'
+	'KJ808973.1_Papio_hamadryas_B1_Amina_dloop'
+	'KJ808974.1_Papio_hamadryas_B1_Andy_dloop'
+	'KJ808975.1_Papio_hamadryas_B1_Archer_dloop'
+	'KJ808976.1_Papio_hamadryas_B1_Awash_dloop'
+	'KJ808977.1_Papio_hamadryas_B1_Cef_dloop'
+	'KJ808978.1_Papio_hamadryas_B1_Clea_dloop'
+	'KJ808979.1_Papio_hamadryas_B1_Dinich_dloop'
+	'KJ808980.1_Papio_hamadryas_B1_Emma_dloop'
+	'KJ808981.1_Papio_hamadryas_B1_Forest_dloop'
+	'KJ808982.1_Papio_hamadryas_B1_Fro_dloop'
+	'KJ808983.1_Papio_hamadryas_B1_Honda_dloop'
+	'KJ808984.1_Papio_hamadryas_B1_Jah_dloop'
+	'KJ808985.1_Papio_hamadryas_B1_Jeff_dloop'
+	'KJ808986.1_Papio_hamadryas_B1_Julie_dloop'
+	'KJ808987.1_Papio_hamadryas_B1_Kate_dloop'
+	'KJ808988.1_Papio_hamadryas_B1_Ken_dloop'
+	'KJ808989.1_Papio_hamadryas_B1_Lola_dloop'
+	'KJ808990.1_Papio_hamadryas_B1_Mimi_dloop'
+	'KJ808991.1_Papio_hamadryas_B1_Momo_dloop'
+	'KJ808992.1_Papio_hamadryas_B1_OEB_dloop'
+	'KJ808993.1_Papio_hamadryas_B1_Papaya_dloop'
+	'KJ808994.1_Papio_hamadryas_B1_Peach_dloop'
+	'KJ808995.1_Papio_hamadryas_B1_Petunia_dloop'
+	'KJ808996.1_Papio_hamadryas_B1_Pippen_dloop'
+	'KJ808997.1_Papio_hamadryas_B1_Porsche_dloop'
+	'KJ808998.1_Papio_hamadryas_B1_Rachel_dloop'
+	'KJ808999.1_Papio_hamadryas_B1_Shato_dloop'
+	'KJ809000.1_Papio_hamadryas_B1_Skippy_dloop'
+	'KJ809001.1_Papio_hamadryas_B1_Smarty_dloop'
+	'KJ809002.1_Papio_hamadryas_B1_Sophie_dloop'
+	'KJ809003.1_Papio_hamadryas_B1_Sue_dloop'
+	'KJ809004.1_Papio_hamadryas_B1_Tap_dloop'
+	'KJ809005.1_Papio_hamadryas_B1_Tashaga_dloop'
+	'KJ809006.1_Papio_hamadryas_B1_Torn_dloop'
+	'KJ809007.1_Papio_hamadryas_B1_Trish_dloop'
+	'KJ809008.1_Papio_hamadryas_B1_Yirdaw_dloop'
+	'KJ809009.1_Papio_hamadryas_B1_Zac_dloop'
+	'KJ809010.1_Papio_hamadryas_B1_Zodu_dloop'
+	'KJ809011.1_Papio_hamadryas_B1_Zoe_dloop'
+	'KJ809012.1_Papio_hamadryas_B2_1_dloop'
+	'KJ809013.1_Papio_hamadryas_B3_1_dloop'
+	'KJ809014.1_Papio_hamadryas_B3_39_dloop'
+	'KJ809015.1_Papio_hamadryas_B4_29_dloop'
+	'KJ809016.1_Papio_hamadryas_B5_11_dloop'
+	'KJ809017.1_Papio_hamadryas_B5_22_dloop'
+	'KJ809018.1_Papio_hamadryas_B5_3_dloop'
+	'KJ809042.1_Papio_hamadryas_B1_Lizzy_dloop'
+	'KJ809043.1_Papio_hamadryas_B1_MM_dloop'
+	'KF693018.1_Papio_hamadryas_322PHMie_dloop'
+	'KJ809036.1_Papio_hamadryas_B1_Daisy_dloop'
+	'KJ809037.1_Papio_hamadryas_B1_Jabba_dloop'
+	'KJ809038.1_Papio_hamadryas_B1_Jack_dloop'
+	'KJ809039.1_Papio_hamadryas_B1_Loo_dloop'
+	'KJ809040.1_Papio_hamadryas_B3_36_dloop'
+	'KJ809041.1_Papio_hamadryas_B5_7_dloop'
+	'KF693001.1_Papio_hamadryas_300PHASt_dloop'
+	'KF693004.1_Papio_hamadryas_303PHASt_dloop'
+	'KF693005.1_Papio_hamadryas_304PHASt_dloop'
+	'KJ809049.1_Papio_hamadryas_B2_6_dloop'
+	'KJ809050.1_Papio_hamadryas_B3_10_dloop'
+	'KF693003.1_Papio_hamadryas_302PHASt_dloop'
+	'KJ808958.1_Papio_hamadryas_B1_Betty_dloop'
+	'KJ808959.1_Papio_hamadryas_B1_Dundee_dloop'
+	'KJ808960.1_Papio_hamadryas_B1_Ford_dloop'
+	'KJ808961.1_Papio_hamadryas_B1_Hiwot_dloop'
+	'KJ808962.1_Papio_hamadryas_B1_Jill_dloop'
+	'KJ808963.1_Papio_hamadryas_B1_Melon_dloop'
+	'KJ808964.1_Papio_hamadryas_B1_Mick_dloop'
+	'KJ808965.1_Papio_hamadryas_B1_Sage_dloop'
+	'KJ808966.1_Papio_hamadryas_B1_Tory_dloop'
+	'KJ808967.1_Papio_hamadryas_B2_19_dloop'
+	'KJ808968.1_Papio_hamadryas_B3_11_dloop'
+	'KJ808969.1_Papio_hamadryas_B3_2_dloop'
+	'KJ808970.1_Papio_hamadryas_B3_20_dloop'
+	'KJ808971.1_Papio_hamadryas_B3_29_dloop'
+	'KJ808972.1_Papio_hamadryas_B5_12_dloop'
+	'KM267322.1_Papio_anubis_x_hamadryas_0327PXWol_dloop'
+	'KM267323.1_Papio_anubis_x_hamadryas_0328PXWol_dloop'
+	'KM267324.1_Papio_anubis_x_hamadryas_0329PXWol_dloop'
+	'KM267325.1_Papio_anubis_x_hamadryas_0330PXWol_dloop'
+	'KM267326.1_Papio_anubis_x_hamadryas_0331PXWol_dloop'
+	'KJ809019.1_Papio_hamadryas_B1_Critical_dloop'
+	'KJ809020.1_Papio_hamadryas_B1_Wendell_dloop'
+	'KJ809021.1_Papio_hamadryas_B3_40_dloop'
+	'KF693007.1_Papio_hamadryas_311PHGer_dloop'
+	'KF693015.1_Papio_hamadryas_319PHGer_dloop'
+	'KF693020.1_Papio_hamadryas_324PHMie_dloop'
+	'KF693021.1_Papio_hamadryas_325PHMie_dloop'
+	'KJ809065.1_Papio_hamadryas_B1_Salata_dloop'
+	'KJ809066.1_Papio_hamadryas_B3_26_dloop'
+	'KJ809067.1_Papio_hamadryas_B3_8_dloop'
+	'KJ808889.1_Papio_hamadryas_B1_Abebich_dloop'
+	'KJ808890.1_Papio_hamadryas_B1_Arfincha_dloop'
+	'KJ808891.1_Papio_hamadryas_B1_Bali_dloop'
+	'KJ808892.1_Papio_hamadryas_B1_Cookie_dloop'
+	'KJ808893.1_Papio_hamadryas_B1_Den_dloop'
+	'KJ808894.1_Papio_hamadryas_B1_Ethan_dloop'
+	'KJ808895.1_Papio_hamadryas_B1_Evangadi_dloop'
+	'KJ808896.1_Papio_hamadryas_B1_Frewote_dloop'
+	'KJ808897.1_Papio_hamadryas_B1_Marmush_dloop'
+	'KJ808898.1_Papio_hamadryas_B1_Mathius_dloop'
+	'KJ808899.1_Papio_hamadryas_B1_Maxine_dloop'
+	'KJ808900.1_Papio_hamadryas_B1_Mywindow_dloop'
+	'KJ808901.1_Papio_hamadryas_B1_Olive_dloop'
+	'KJ808902.1_Papio_hamadryas_B1_Steffi_dloop'
+	'KJ808903.1_Papio_hamadryas_B1_Titi_dloop'
+	'KJ808904.1_Papio_hamadryas_B2_2_dloop'
+	'KJ808905.1_Papio_hamadryas_B2_29_dloop'
+	'KJ808906.1_Papio_hamadryas_B3_28_dloop'
+	'KJ808907.1_Papio_hamadryas_B3_35_dloop'
+	'KJ808908.1_Papio_hamadryas_B4_26_dloop'
+	'KJ808909.1_Papio_hamadryas_B4_28_dloop'
+	'KJ808910.1_Papio_hamadryas_B5_19_dloop'
+	'KJ808911.1_Papio_hamadryas_B5_2_dloop'
+	'KJ808912.1_Papio_hamadryas_B5_25_dloop'
+	'KJ808913.1_Papio_hamadryas_B5_4_dloop'
+	'KJ808914.1_Papio_hamadryas_B5_5_dloop'
+	'KJ809055.1_Papio_hamadryas_B4_15_dloop'
+	'KJ809056.1_Papio_hamadryas_B4_30_dloop'
+	'KJ809057.1_Papio_hamadryas_B4_32_dloop'
+	'KJ809044.1_Papio_hamadryas_B3_19_dloop'
+	'KJ809045.1_Papio_hamadryas_B4_34_dloop'
+	'KJ809046.1_Papio_hamadryas_B5_14_dloop'
+	'KJ809048.1_Papio_hamadryas_B2_5_dloop'
+	'KJ809022.1_Papio_hamadryas_B1_Clyde_dloop'
+	'KJ809023.1_Papio_hamadryas_B1_Demi_dloop'
+	'KJ809024.1_Papio_hamadryas_B1_Fawn_dloop'
+	'KJ809025.1_Papio_hamadryas_B1_Kitten_dloop'
+	'KJ809026.1_Papio_hamadryas_B1_Rea_dloop'
+	'KJ809027.1_Papio_hamadryas_B1_Teddy_dloop'
+	'KJ809028.1_Papio_hamadryas_B2_33_dloop'
+	'KJ809029.1_Papio_hamadryas_B3_41_dloop'
+	'KJ809030.1_Papio_hamadryas_B4_16_dloop'
+	'KJ809031.1_Papio_hamadryas_B4_27_dloop'
+	'KJ809032.1_Papio_hamadryas_B4_31_dloop'
+	'KJ809033.1_Papio_hamadryas_B4_8_dloop'
+	'KJ809034.1_Papio_hamadryas_B5_24_dloop'
+	'KJ809035.1_Papio_hamadryas_B5_8_dloop'
+	'KJ809069.1_Papio_hamadryas_B4_23_dloop'
+	'KJ808915.1_Papio_hamadryas_B1_Ashenafi_dloop'
+	'KJ808916.1_Papio_hamadryas_B1_CandyDarian_dloop'
+	'KJ808917.1_Papio_hamadryas_B1_Chaf_dloop'
+	'KJ808918.1_Papio_hamadryas_B1_Dawno_dloop'
+	'KJ808919.1_Papio_hamadryas_B1_Dusty_dloop'
+	'KJ808920.1_Papio_hamadryas_B1_FakeDundee_dloop'
+	'KJ808921.1_Papio_hamadryas_B1_Frodo_dloop'
+	'KJ808922.1_Papio_hamadryas_B1_Gump_dloop'
+	'KJ808923.1_Papio_hamadryas_B1_Herb_dloop'
+	'KJ808924.1_Papio_hamadryas_B1_Iris_dloop'
+	'KJ808925.1_Papio_hamadryas_B1_Joro_dloop'
+	'KJ808926.1_Papio_hamadryas_B1_juv_dloop'
+	'KJ808927.1_Papio_hamadryas_B1_Koshy_dloop'
+	'KJ808928.1_Papio_hamadryas_B1_Lilly_dloop'
+	'KJ808929.1_Papio_hamadryas_B1_Mac_dloop'
+	'KJ808930.1_Papio_hamadryas_B1_Marigold_dloop'
+	'KJ808931.1_Papio_hamadryas_B1_Mazda_dloop'
+	'KJ808932.1_Papio_hamadryas_B1_Monica_dloop'
+	'KJ808933.1_Papio_hamadryas_B1_Naomi_dloop'
+	'KJ808934.1_Papio_hamadryas_B1_Nikon_dloop'
+	'KJ808935.1_Papio_hamadryas_B1_Ourwall_dloop'
+	'KJ808936.1_Papio_hamadryas_B1_Patch_dloop'
+	'KJ808937.1_Papio_hamadryas_B1_Pete_dloop'
+	'KJ808938.1_Papio_hamadryas_B1_Rose_dloop'
+	'KJ808939.1_Papio_hamadryas_B1_Ruggee_dloop'
+	'KJ808940.1_Papio_hamadryas_B1_Saba_dloop'
+	'KJ808941.1_Papio_hamadryas_B1_Sam_dloop'
+	'KJ808942.1_Papio_hamadryas_B1_Serious_dloop'
+	'KJ808943.1_Papio_hamadryas_B1_Skivy_dloop'
+	'KJ808944.1_Papio_hamadryas_B1_Toni_dloop'
+	'KJ808945.1_Papio_hamadryas_B1_Yane_dloop'
+	'KJ808946.1_Papio_hamadryas_B1_Yebetale_dloop'
+	'KJ808947.1_Papio_hamadryas_B2_16_dloop'
+	'KJ808948.1_Papio_hamadryas_B2_7_dloop'
+	'KJ808949.1_Papio_hamadryas_B2_8_dloop'
+	'KJ808950.1_Papio_hamadryas_B3_13_dloop'
+	'KJ808951.1_Papio_hamadryas_B3_23_dloop'
+	'KJ808952.1_Papio_hamadryas_B3_25_dloop'
+	'KJ808953.1_Papio_hamadryas_B3_27_dloop'
+	'KJ808954.1_Papio_hamadryas_B3_4_dloop'
+	'KJ808955.1_Papio_hamadryas_B3_6_dloop'
+	'KJ808956.1_Papio_hamadryas_B5_13_dloop'
+	'KJ808957.1_Papio_hamadryas_B5_21_dloop'
+	'KJ809071.1_Papio_hamadryas_B1_Mabel_dloop'
+	'KJ809070.1_Papio_hamadryas_B5_10_dloop'
+	'KJ809051.1_Papio_hamadryas_B1_Eleni_dloop'
+	'KJ809052.1_Papio_hamadryas_B4_1_dloop'
+	'KJ809053.1_Papio_hamadryas_B4_20_dloop'
+	'KJ809054.1_Papio_hamadryas_B5_15_dloop'
+	'KJ808850.1_Papio_hamadryas_B1_Abba_dloop'
+	'KJ808851.1_Papio_hamadryas_B1_Abu_dloop'
+	'KJ808852.1_Papio_hamadryas_B1_Bubba_dloop'
+	'KJ808853.1_Papio_hamadryas_B1_Crash_dloop'
+	'KJ808854.1_Papio_hamadryas_B1_Doho_dloop'
+	'KJ808855.1_Papio_hamadryas_B1_Eli_dloop'
+	'KJ808856.1_Papio_hamadryas_B1_Filly_dloop'
+	'KJ808857.1_Papio_hamadryas_B1_Hasna_dloop'
+	'KJ808858.1_Papio_hamadryas_B1_Josie/Jojo_dloop'
+	'KJ808859.1_Papio_hamadryas_B1_Kiki_dloop'
+	'KJ808860.1_Papio_hamadryas_B1_Kokoby_dloop'
+	'KJ808861.1_Papio_hamadryas_B1_Maggie_dloop'
+	'KJ808862.1_Papio_hamadryas_B1_Mary_dloop'
+	'KJ808863.1_Papio_hamadryas_B1_Mercury_dloop'
+	'KJ808864.1_Papio_hamadryas_B1_Meta_dloop'
+	'KJ808865.1_Papio_hamadryas_B1_Molly_dloop'
+	'KJ808866.1_Papio_hamadryas_B1_Nuriya_dloop'
+	'KJ808867.1_Papio_hamadryas_B1_Ozlo_dloop'
+	'KJ808868.1_Papio_hamadryas_B1_Rip_dloop'
+	'KJ808869.1_Papio_hamadryas_B1_Rita_dloop'
+	'KJ808870.1_Papio_hamadryas_B1_Rock_dloop'
+	'KJ808871.1_Papio_hamadryas_B1_Shahrina_dloop'
+	'KJ808872.1_Papio_hamadryas_B1_Sobure_dloop'
+	'KJ808873.1_Papio_hamadryas_B1_Sorson_dloop'
+	'KJ808874.1_Papio_hamadryas_B1_Sosha_dloop'
+	'KJ808875.1_Papio_hamadryas_B1_Trip_dloop'
+	'KJ808876.1_Papio_hamadryas_B1_Tulip_dloop'
+	'KJ808877.1_Papio_hamadryas_B1_Zaf_dloop'
+	'KJ808878.1_Papio_hamadryas_B2_10_dloop'
+	'KJ808879.1_Papio_hamadryas_B2_14_dloop'
+	'KJ808880.1_Papio_hamadryas_B3_14_dloop'
+	'KJ808881.1_Papio_hamadryas_B3_21_dloop'
+	'KJ808882.1_Papio_hamadryas_B4_17_dloop'
+	'KJ808883.1_Papio_hamadryas_B4_18_dloop'
+	'KJ808884.1_Papio_hamadryas_B4_19_dloop'
+	'KJ808885.1_Papio_hamadryas_B4_5_dloop'
+	'KJ808886.1_Papio_hamadryas_B4_7_dloop'
+	'KJ808887.1_Papio_hamadryas_B5_16_dloop'
+	'KJ808888.1_Papio_hamadryas_B5_17_dloop'
+	'KJ809068.1_Papio_hamadryas_B3_33_dloop'
+	'KJ809058.1_Papio_hamadryas_B3_24_dloop'
+	'KJ809059.1_Papio_hamadryas_B4_6_dloop'
+	'KM267315.1_Papio_hamadryas_0241PHDur_dloop'
+	'AF275443.1_Papio_hamadryas_hamadryas_P60_Mol_dloop'
+	'AF275393.1_Papio_hamadryas_hamadryas_P10_Dur_dloop'
+	'AF275437.1_Papio_hamadryas_hamadryas_P54_Gel_dloop'
+	'KM267316.1_Papio_hamadryas_0243PHDur_dloop'
+	'AF275389.1_Papio_hamadryas_hamadryas_P6_Fur_dloop'
+	'AF275455.1_Papio_hamadryas_hamadryas_P74_Kub_dloop'
+	'KF693025.1_Papio_hamadryas_396PHAfb_dloop'
+	'AF275386.1_Papio_hamadryas_hamadryas_P3_Fur_dloop'
+	'AF275395.1_Papio_hamadryas_hamadryas_P12_Dur_dloop'
+	'AF275404.1_Papio_hamadryas_hamadryas_P21_Aba_dloop'
+	'AF275396.1_Papio_hamadryas_hamadryas_P13_Dur_dloop'
+	'AF275398.1_Papio_hamadryas_hamadryas_P15_Aba_dloop'
+	'AF275423.1_Papio_hamadryas_hamadryas_P40_Dog_dloop'
+	'AF275402.1_Papio_hamadryas_hamadryas_P19_Aba_dloop'
+	'AF275387.1_Papio_hamadryas_hamadryas_P4_Fur_dloop'
+	'AF275414.1_Papio_hamadryas_hamadryas_P31_Abd_dloop'
+	'AF275407.1_Papio_hamadryas_hamadryas_P24_Aba_dloop'
+	'AF275408.1_Papio_hamadryas_hamadryas_P25_Aba_dloop'
+	'AF275392.1_Papio_hamadryas_hamadryas_P9_Fur_dloop'
+	'AF275431.1_Papio_hamadryas_hamadryas_P48_Gel_dloop'
+	'KF692990.1_Papio_hamadryas_226PHHal_dloop'
+	'AF275394.1_Papio_hamadryas_hamadryas_P11_Dur_dloop'
+	'AF275401.1_Papio_hamadryas_hamadryas_P18_Aba_dloop'
+	'AF275433.1_Papio_hamadryas_hamadryas_P50_Gel_dloop'
+	'KF692971.1_Papio_hamadryas_112PHKub_dloop'
+	'KF693002.1_Papio_hamadryas_301PHASt_dloop'
+	'AF275397.1_Papio_hamadryas_hamadryas_P14_Aba_dloop'
+	'AF275411.1_Papio_hamadryas_hamadryas_P28_Abd_dloop'
+	'AF275416.1_Papio_hamadryas_hamadryas_P33_Abd_dloop'
+	'AF275418.1_Papio_hamadryas_hamadryas_P35_Abd_dloop'
+	'AF275412.1_Papio_hamadryas_hamadryas_P29_Abd_dloop'
+	'AF275419.1_Papio_hamadryas_hamadryas_P36_Abd_dloop'
+	'AF275420.1_Papio_hamadryas_hamadryas_P37_Abd_dloop'
+	'AF275417.1_Papio_hamadryas_hamadryas_P34_Abd_dloop'
+	'AF275439.1_Papio_hamadryas_hamadryas_P56_Mol_dloop'
+	'AF275428.1_Papio_hamadryas_hamadryas_P45_Deb_dloop'
+	'AF275434.1_Papio_hamadryas_hamadryas_P51_Gel_dloop'
+	'AF275406.1_Papio_hamadryas_hamadryas_P23_Aba_dloop'
+	'KF692973.1_Papio_hamadryas_114PHKub_dloop'
+	'AF275400.1_Papio_hamadryas_hamadryas_P17_Aba_dloop'
+	'AF275429.1_Papio_hamadryas_hamadryas_P46_Deb_dloop'
+	'AF275446.1_Papio_hamadryas_hamadryas_P65_Bbr_dloop'
+	'KF692996.1_Papio_hamadryas_235PHFil_dloop'
+	'KF692975.1_Papio_hamadryas_206PHHim_dloop'
+	'KF692980.1_Papio_hamadryas_211PHHim_dloop'
+	'KF692974.1_Papio_hamadryas_115PHMen_dloop'
+	'AF275430.1_Papio_hamadryas_hamadryas_P47_Deb_dloop'
+	'KF692969.1_Papio_hamadryas_110PHKub_dloop'
+	'KF692976.1_Papio_hamadryas_207PHHim_dloop'
+	'KF692979.1_Papio_hamadryas_210PHHim_dloop'
+	'KF692981.1_Papio_hamadryas_212PHHim_dloop'
+	'KF692977.1_Papio_hamadryas_208PHHim_dloop'
+	'KF692982.1_Papio_hamadryas_213PHHim_dloop'
+	'KF692983.1_Papio_hamadryas_214PHHim_dloop'
+	'KF693023.1_Papio_hamadryas_391PHAfb_dloop'
+	'KF693006.1_Papio_hamadryas_310PHGer_dloop'
+	'KF693012.1_Papio_hamadryas_316PHGer_dloop'
+	'KM267317.1_Papio_anubis_x_hamadryas_0305PXAFa_dloop'
+	'KM267318.1_Papio_anubis_x_hamadryas_0306PXAFa_dloop'
+	'KM267319.1_Papio_anubis_x_hamadryas_0307PXAFa_dloop'
+	'KM267320.1_Papio_anubis_x_hamadryas_0308PXAFa_dloop'
+	'KM267321.1_Papio_anubis_x_hamadryas_0309PXAFa_dloop'
+	'KF693016.1_Papio_hamadryas_320PHMie_dloop'
+	'KF693019.1_Papio_hamadryas_323PHMie_dloop'
+	'KF693157.1_Papio_anubis_0333PAAda_dloop'
+	'KF693164.1_Papio_anubis_0340PAWen_dloop'
+	'KF693165.1_Papio_anubis_0341PAWen_dloop'
+	'KF693167.1_Papio_anubis_0343PAWen_dloop'
+	'KF693166.1_Papio_anubis_0342PAWen_dloop'
+	'KF693156.1_Papio_anubis_0332PAAda_dloop'
+	'KF693158.1_Papio_anubis_0334PAAda_dloop'
+	'KF693159.1_Papio_anubis_0335PAAda_dloop'
+	'KF693160.1_Papio_anubis_0336PAAda_dloop'
+	'KF693161.1_Papio_anubis_0337PAAla_dloop'
+	'KF693162.1_Papio_anubis_0338PAAla_dloop'
+	'KF693163.1_Papio_anubis_0339PAAla_dloop'
+	'KF693168.1_Papio_anubis_0344PAMan_dloop'
+	'KF693169.1_Papio_anubis_0345PAMan_dloop'
+	'KF693170.1_Papio_anubis_0346PAMan_dloop'
+	'KF693171.1_Papio_anubis_0347PAMan_dloop'
+	'KF693172.1_Papio_anubis_0348PAMan_dloop'
+	'KF693173.1_Papio_anubis_0349PAMan_dloop'
+	'KF693088.1_Papio_hamadryas_1595PHDad_dloop'
+	'AF275453.1_Papio_hamadryas_hamadryas_P72_Kub_dloop'
+	'AF275454.1_Papio_hamadryas_hamadryas_P73_Kub_dloop'
+	'KF693024.1_Papio_hamadryas_395PHAfb_dloop'
+	'KF692970.1_Papio_hamadryas_111PHKub_dloop'
+	'AF275435.1_Papio_hamadryas_hamadryas_P52_Gel_dloop'
+	'AF275432.1_Papio_hamadryas_hamadryas_P49_Gel_dloop'
+	'AF275436.1_Papio_hamadryas_hamadryas_P53_Gel_dloop'
+	'KF692994.1_Papio_hamadryas_231PHHal_dloop'
+	'KF692993.1_Papio_hamadryas_230PHHal_dloop'
+	'KF692978.1_Papio_hamadryas_209PHHim_dloop'
+	'AF275452.1_Papio_hamadryas_hamadryas_P71_Kub_dloop'
+	'KF692998.1_Papio_hamadryas_237PHFil_dloop'
+	'KF693010.1_Papio_hamadryas_314PHGer_dloop'
+	'AF275422.1_Papio_hamadryas_hamadryas_P39_Dog_dloop'
+	'AF275427.1_Papio_hamadryas_hamadryas_P44_Dog_dloop'
+	'KF692999.1_Papio_hamadryas_238PHFil_dloop'
+	'AF275415.1_Papio_hamadryas_hamadryas_P32_Abd_dloop'
+	'AF275410.1_Papio_hamadryas_hamadryas_P27_Aba_dloop'
+	'AF275413.1_Papio_hamadryas_hamadryas_P30_Abd_dloop'
+	'AF275424.1_Papio_hamadryas_hamadryas_P41_Dog_dloop'
+	'KF693000.1_Papio_hamadryas_239PHFil_dloop'
+	'AF275421.1_Papio_hamadryas_hamadryas_P38_Abd_dloop'
+	'AF275399.1_Papio_hamadryas_hamadryas_P16_Aba_dloop'
+	'AF275405.1_Papio_hamadryas_hamadryas_P22_Aba_dloop'
+	'AF275447.1_Papio_hamadryas_hamadryas_P66_Bbr_dloop'
+	'KF692967.1_Papio_hamadryas_062PHBea_dloop'
+	'KF692968.1_Papio_hamadryas_063PHBea_dloop'
+	'KF693085.1_Papio_hamadryas_419PHBuL_dloop'
+	'KF693035.1_Papio_hamadryas_Abh065_dloop'
+	'KF693041.1_Papio_hamadryas_Abh088_dloop'
+	'KM267331.1_Papio_hamadryas_DW104PHIra_dloop'
+	'KF693028.1_Papio_hamadryas_Abh041_dloop'
+	'KF693037.1_Papio_hamadryas_Abh070_dloop'
+	'KF693042.1_Papio_hamadryas_Abh094_dloop'
+	'KF693078.1_Papio_hamadryas_120PHDhi_dloop'
+	'KF693079.1_Papio_hamadryas_413PHBuH_dloop'
+	'KF693080.1_Papio_hamadryas_414PHBuH_dloop'
+	'KF693082.1_Papio_hamadryas_416PHBuH_dloop'
+	'KF693086.1_Papio_hamadryas_420PHBuL_dloop'
+	'KF693087.1_Papio_hamadryas_421PHBuL_dloop'
+	'KM267327.1_Papio_hamadryas_0413PHBuH_dloop'
+	'KM267330.1_Papio_hamadryas_DW037PHRay_dloop'
+	'AF275445.1_Papio_hamadryas_hamadryas_P64_Bbr_dloop'
+	'AF275451.1_Papio_hamadryas_hamadryas_P70_Bbr_dloop'
+	'AF275456.1_Papio_hamadryas_hamadryas_P75_Kub_dloop'
+	'AF275457.1_Papio_hamadryas_hamadryas_P76_Kub_dloop'
+	'AF275440.1_Papio_hamadryas_hamadryas_P57_Mol_dloop'
+	'AF275441.1_Papio_hamadryas_hamadryas_P58_Mol_dloop'
+	'KF692987.1_Papio_hamadryas_220PHMen_dloop'
+	'KF692986.1_Papio_hamadryas_218PHMen_dloop'
+	'KF692984.1_Papio_hamadryas_215PHMen_dloop'
+	'KF692985.1_Papio_hamadryas_217PHMen_dloop'
+	'AF275449.1_Papio_hamadryas_hamadryas_P68_Bbr_dloop'
+	'KF692972.1_Papio_hamadryas_113PHKub_dloop'
+	'AF275426.1_Papio_hamadryas_hamadryas_P43_Dog_dloop'
+	'AF275425.1_Papio_hamadryas_hamadryas_P42_Dog_dloop'
+	'KF692995.1_Papio_hamadryas_232PHFil_dloop'
+	'KF692997.1_Papio_hamadryas_236PHFil_dloop'
+	'AF275448.1_Papio_hamadryas_hamadryas_P67_Bbr_dloop'
+	'AF275450.1_Papio_hamadryas_hamadryas_P69_Bbr_dloop'
+	'KF693129.1_Papio_anubis_0181PATes_dloop'
+	'AF275459.1_Papio_cynocephalus_anubis_P78_Hay_dloop'
+	'AF275461.1_Papio_cynocephalus_anubis_P80_Hay_dloop'
+	'AF275458.1_Papio_cynocephalus_anubis_P77_Hay_dloop'
+	'AF275460.1_Papio_cynocephalus_anubis_P79_Hay_dloop'
+	'AF275462.1_Papio_cynocephalus_anubis_P81_Hay_dloop'
+	'AF275463.1_Papio_cynocephalus_anubis_P82_Hay_dloop'
+	'AF275464.1_Papio_cynocephalus_anubis_P83_Hay_dloop'
+	'AF275467.1_Papio_cynocephalus_anubis_P86_Hay_dloop'
+	'AF275469.1_Papio_cynocephalus_anubis_P88_Hay_dloop'
+	'AF275470.1_Papio_cynocephalus_anubis_P89_Tes_dloop'
+	'AF275471.1_Papio_cynocephalus_anubis_P90_Tes_dloop'
+	'AF275472.1_Papio_cynocephalus_anubis_P91_Tes_dloop'
+	'AF275473.1_Papio_cynocephalus_anubis_P92_Tes_dloop'
+	'AF275474.1_Papio_cynocephalus_anubis_P93_Tes_dloop'
+	'AF275475.1_Papio_cynocephalus_anubis_P94_Tes_dloop'
+	'KF693130.1_Papio_anubis_0182PATes_dloop'
+	'KF693131.1_Papio_anubis_0183PATes_dloop'
+	'KF693146.1_Papio_anubis_0200PAHay_dloop'
+	'KF693147.1_Papio_anubis_0201PAHay_dloop'
+	'KF693148.1_Papio_anubis_0202PAHay_dloop'
+	'KF693149.1_Papio_anubis_0203PAHay_dloop'
+	'KF693150.1_Papio_anubis_0204PAHay_dloop'
+	'AF275444.1_Papio_hamadryas_hamadryas_P61_Mol_dloop'
+	'KF693125.1_Papio_anubis_0175PASha_dloop'
+	'KF693126.1_Papio_anubis_0176PASha_dloop'
+	'KF693127.1_Papio_anubis_0177PASha_dloop'
+	'KF693128.1_Papio_anubis_0178PASha_dloop'
+	'KF693140.1_Papio_anubis_0192PAHad_dloop'
+	'KF693141.1_Papio_anubis_0193PAHad_dloop'
+	'KF693142.1_Papio_anubis_0194PAHad_dloop'
+	'KF693143.1_Papio_anubis_0195PAHad_dloop'
+	'KF693144.1_Papio_anubis_0196PAHad_dloop'
+	'KF693145.1_Papio_anubis_0197PAHad_dloop'
+	'KF693132.1_Papio_anubis_0184PAGri_dloop'
+	'KF693133.1_Papio_anubis_0185PAGri_dloop'
+	'KF693134.1_Papio_anubis_0186PAGri_dloop'
+	'KF693135.1_Papio_anubis_0187PAGri_dloop'
+	'KF693136.1_Papio_anubis_0188PAGri_dloop'
+	'KF693137.1_Papio_anubis_0189PAGri_dloop'
+	'KF693138.1_Papio_anubis_0190PAGri_dloop'
+	'AF275465.1_Papio_cynocephalus_anubis_P84_Hay_dloop'
+	'AF275466.1_Papio_cynocephalus_anubis_P85_Hay_dloop'
+	'AF275468.1_Papio_cynocephalus_anubis_P87_Hay_dloop'
+	'KF693139.1_Papio_anubis_0191PAGri_dloop'
+	'AF275385.1_Papio_hamadryas_hamadryas_P2_Fur_dloop'
+	'AF275403.1_Papio_hamadryas_hamadryas_P20_Aba_dloop'
+	'KM267314.1_Papio_hamadryas_0240PHDur_dloop'
+	'KF692988.1_Papio_hamadryas_223PHHal_dloop'
+	'KF692991.1_Papio_hamadryas_227PHHal_dloop'
+	'KF692989.1_Papio_hamadryas_225PHHal_dloop'
+	'KF692992.1_Papio_hamadryas_229PHHal_dloop'
+	'AF275438.1_Papio_hamadryas_hamadryas_P55_Mol_dloop'
+	'AF275442.1_Papio_hamadryas_hamadryas_P59_Mol_dloop'
+	'AF275388.1_Papio_hamadryas_hamadryas_P5_Fur_dloop'
+	'AF275384.1_Papio_hamadryas_hamadryas_P1_Fur_dloop'
+	'AF275409.1_Papio_hamadryas_hamadryas_P26_Aba_dloop'
+	'AF275391.1_Papio_hamadryas_hamadryas_P8_Fur_dloop'
+	'AF275390.1_Papio_hamadryas_hamadryas_P7_Fur_dloop'
+;
+end;
+
+begin characters;
+	dimensions nchar=176;
+	format datatype=dna missing=? gap=-;
+	matrix
+	762_PaE	CNANNNNNNNNNNNNNNNNNNNNNNNNNANATGTTCTTTNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCNNATCTGAATTNATCNNACAGTANNNNNNNNNNNNNNNNNNNNNNNNNNNNNNATACNATTC-AGAAAGTCCTCTTCACCACGGATGACCCCCCTCACTT
+	SMNS768_PaE	NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTCTTTCAAAGCNNNNNNNNNNNNNNNNNAATATCAACAGACCGGATCTGAATTAATCGTACAGTATTACANNNNNCTATTTATCGGACATAGTACATACTATTC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	774_PaE	NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNAAATAATNTTATTTATCNNNNNNNNNNNNNNNNNNNN-NGNNAATCCTNNNNNNNACGGATGACCCCCCTCACTT
+	Paris2_PaE	NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNA-AGAAAATCCTCTTCACCACGGATGACCCCCCTCACTT
+	783_PaE	CTAATNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTATCAACAGACNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCTANTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	769_PaE	CTAATGGATAATCCAACAGTAANNNNNNACNTGTTCTTTCAAAGCCCATNNNNNNNNNNNNNNNNNNNNNNNGACCNAATCTGANNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247464.1_Papio_hamadryas_hamadryas_Abh64_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247449.1_Papio_hamadryas_hamadryas_Abh26_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247477.1_Papio_hamadryas_hamadryas_Abh146_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247455.1_Papio_hamadryas_hamadryas_Abh41_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247456.1_Papio_hamadryas_hamadryas_Abh42_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247457.1_Papio_hamadryas_hamadryas_Abh45_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247472.1_Papio_hamadryas_hamadryas_Abh87_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247473.1_Papio_hamadryas_hamadryas_Abh94_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247480.1_Papio_hamadryas_hamadryas_Abh169_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247489.1_Papio_hamadryas_hamadryas_Abh202_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247501.1_Papio_hamadryas_hamadryas_Abh250_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247503.1_Papio_hamadryas_hamadryas_Abh264_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247507.1_Papio_hamadryas_hamadryas_Abh280_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247509.1_Papio_hamadryas_hamadryas_Abh285_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247497.1_Papio_hamadryas_hamadryas_Abh238_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247500.1_Papio_hamadryas_hamadryas_Abh249_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247474.1_Papio_hamadryas_hamadryas_Abh98_dloop'	CTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247512.1_Papio_hamadryas_hamadryas_Abh291_dloop'	CTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247478.1_Papio_hamadryas_hamadryas_Abh152_dloop'	CNNNNNNNNNNCCCAACAGTAATACATNACATNTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247519.1_Papio_hamadryas_hamadryas_Bah6_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCTTTCCAAAGCCTATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247510.1_Papio_hamadryas_hamadryas_Abh286_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247511.1_Papio_hamadryas_hamadryas_Abh288_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCGTGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247476.1_Papio_hamadryas_hamadryas_Abh144_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247481.1_Papio_hamadryas_hamadryas_Abh178_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCCTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247475.1_Papio_hamadryas_hamadryas_Abh142_dloop'	TTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247448.1_Papio_hamadryas_hamadryas_Abh25_dloop'	CTAATGGATAACCCAACAGTAATACATAGCATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247469.1_Papio_hamadryas_hamadryas_Abh73_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCCTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247518.1_Papio_hamadryas_hamadryas_Bah5_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCTATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247528.1_Papio_hamadryas_hamadryas_Ba17_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCTATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247471.1_Papio_hamadryas_hamadryas_Abh83_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247504.1_Papio_hamadryas_hamadryas_Abh266_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247532.1_Papio_hamadryas_hamadryas_Tif2_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247541.1_Papio_hamadryas_hamadryas_Tif13_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247542.1_Papio_hamadryas_hamadryas_Tif14_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247543.1_Papio_hamadryas_hamadryas_Tif15_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247535.1_Papio_hamadryas_hamadryas_Tif5_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247536.1_Papio_hamadryas_hamadryas_Tif7_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247537.1_Papio_hamadryas_hamadryas_Tif9_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247539.1_Papio_hamadryas_hamadryas_Tif11_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247508.1_Papio_hamadryas_hamadryas_Abh282_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247443.1_Papio_hamadryas_hamadryas_Abh20_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247468.1_Papio_hamadryas_hamadryas_Abh72_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247479.1_Papio_hamadryas_hamadryas_Ab164_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247450.1_Papio_hamadryas_hamadryas_Abh27_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247451.1_Papio_hamadryas_hamadryas_Abh28_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247452.1_Papio_hamadryas_hamadryas_Abh29_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247513.1_Papio_hamadryas_hamadryas_Abh298_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247458.1_Papio_hamadryas_hamadryas_Abh49_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247467.1_Papio_hamadryas_hamadryas_Abh71_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247495.1_Papio_hamadryas_hamadryas_Abh216_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247498.1_Papio_hamadryas_hamadryas_Abh245_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247544.1_Papio_hamadryas_hamadryas_Tif16_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247545.1_Papio_hamadryas_hamadryas_Tif17_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247549.1_Papio_hamadryas_hamadryas_Akl4_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247550.1_Papio_hamadryas_hamadryas_Akl5_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247551.1_Papio_hamadryas_hamadryas_Akl6_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247470.1_Papio_hamadryas_hamadryas_Abh79_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247493.1_Papio_hamadryas_hamadryas_Abh210_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247494.1_Papio_hamadryas_hamadryas_Abh214_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247505.1_Papio_hamadryas_hamadryas_Abh277_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247506.1_Papio_hamadryas_hamadryas_Abh279_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247546.1_Papio_hamadryas_hamadryas_Akl1_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247514.1_Papio_hamadryas_hamadryas_Abh300_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247515.1_Papio_hamadryas_hamadryas_Abh304_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247516.1_Papio_hamadryas_hamadryas_Bah1_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247520.1_Papio_hamadryas_hamadryas_Bah8_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247521.1_Papio_hamadryas_hamadryas_Bah10_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247540.1_Papio_hamadryas_hamadryas_Tif12_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247525.1_Papio_hamadryas_hamadryas_Bah14_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247526.1_Papio_hamadryas_hamadryas_Bah15_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247463.1_Papio_hamadryas_hamadryas_Abh63_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247461.1_Papio_hamadryas_hamadryas_Abh57_dloop'	CTAATGGATAANNCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247524.1_Papio_hamadryas_hamadryas_Bah13_dloop'	CTAATGGATAACCCAGCAGTAGTACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247517.1_Papio_hamadryas_hamadryas_Bah4_dloop'	CTAATGGATAACCCAACAGTAATACATGACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247454.1_Papio_hamadryas_hamadryas_Abh32_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247462.1_Papio_hamadryas_hamadryas_Abh58_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247465.1_Papio_hamadryas_hamadryas_Abh68_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247482.1_Papio_hamadryas_hamadryas_Abh183_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247523.1_Papio_hamadryas_hamadryas_Bah12_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247466.1_Papio_hamadryas_hamadryas_Abh70_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247483.1_Papio_hamadryas_hamadryas_Abh185_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247484.1_Papio_hamadryas_hamadryas_Abh187_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247485.1_Papio_hamadryas_hamadryas_Abh188_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247486.1_Papio_hamadryas_hamadryas_Abh197_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247522.1_Papio_hamadryas_hamadryas_Bah11_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247491.1_Papio_hamadryas_hamadryas_Abh205_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247492.1_Papio_hamadryas_hamadryas_Abh209_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247502.1_Papio_hamadryas_hamadryas_Abh253_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247496.1_Papio_hamadryas_hamadryas_Abh219_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247499.1_Papio_hamadryas_hamadryas_Abh248_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247490.1_Papio_hamadryas_hamadryas_Abh203_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCGTGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247487.1_Papio_hamadryas_hamadryas_Abh198_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247488.1_Papio_hamadryas_hamadryas_Abh199_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247538.1_Papio_hamadryas_hamadryas_Tif10_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247529.1_Papio_hamadryas_hamadryas_Bah18_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247531.1_Papio_hamadryas_hamadryas_Tif1_dloop'	CTAANGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'MG787545.1'	CTAATGGATAATTCAACAGTAGTACATAGTATGCCTTTCCAAAGTCCATACACCACCCCATGGATATCAACAGACCAGATCTGAATTAATCGTACAGTATTACATAACACTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCCCACCACGGATGACCCCCCTCACTT
+	'MT279062.1'	CTAATGGATAATTCAACAGTAGTACATAACATGCTTTTCCAAAGTCCGTACACCACCCCATGAATATCAACAGACCAGATCTGAATTAATCGTACAGTATTACATAACACTATTTATCGGACATAGTACATACCATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'MT279061.1'	CTAATGGATAATTCAACAGTAGTACATAATATGCCCTTCCAAAGTCCATACACCACCCCATGAATATCAATAGACCAGATCTGAATTAATCGTACAGTATTACATAACACTATTTATCGGACATGGTACATACCATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	782_Ph	NNNNNNNNNNNNNCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAATNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNC-NGAAAATCCTTTTCACCACGGATGACCCCCCTCACTT
+	Paris10_PaE	CTAATGGATAACCCAACAGTAATACATAACANGNNNNNNNNNNNNNNNNNNNNNNNNNCATGAATATCAACANACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTNATTGGACATAGNANNNNNNNNNN-NNNAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	784_PaE	CTAATGGATAACCCAACAGTAATACATAACATGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTTAATCGTACAGTATTACATAACGTTATTTGTCGGACATAGCACATACTATNN-NNNAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'JX946199.2'	CTAATAGATAATCCAACAGTAGCACATGACATGTCCTTCCAAAGTTCATGTATCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTGTTACATAATATCATTTATCGGACATAGTACATACCATTCAAGAAAATCCTCTTCACCACGGATGACCCCCCTTACTT
+	785_PaE	CTAATGGATAATCCAACAGTAATACNNNNNNNNNNNNNNNNNNNNNNNTGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTNNNNNNNNNNNNNNNNNNNNNNNC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	Paris9_PaE	CTAATGGATAATTCAACAGTANNNNNNNNNNNNNNNNNNCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAANGTTATNTATNGGACANANNACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'MT279063.1'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGGATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	SMNS764_PaE	CTAATAGATAANNNNNNNNNNNNNNNNNNNNNNNNCNNTCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACANNNNACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	763_Ph	NTNNNNNNNNNNNNNNNNNNNNNNNNNNACATGTCCTTCCANAGNCCATGCACCACCCCATGAATATCAACAGACCAGACCTGGATTAATCGTACAGTATTACATNNCATTATTTATTGGNNNNNNNNNNNNNNATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'JX946196.2'	CTAATGGATAACCCAACAGTAACACATGACATGTTCTTTCAAAGCCCATGCATTACCCTATGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATGTTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCTTCACCACGGATGACCCCCCTCACTT
+	Mummy787_Ph	NNNNNNNNNNNNNCNACAGTAATACATGACATGTCTTTCCAAAGTCCATGCACCGCCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	SMNS767_Ph	TTAATGAATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	SMNS766_PaE	TTAATGGATAGCCCAACAGTAATANNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCCNCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'JX946201.2'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	SMNS765_Ph	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AY247459.1_Papio_hamadryas_hamadryas_Abh50_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247446.1_Papio_hamadryas_hamadryas_Abh23_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AY247547.1_Papio_hamadryas_hamadryas_Akl2_dloop'	CTAATGGATANCCCAACAGTAATACATAACATGTCCTTCCNAAGCCCATGCATCGCCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247447.1_Papio_hamadryas_hamadryas_Abh24_dloop'	CTAATGGATAACCCAACAGTAATACATAGCATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247445.1_Papio_hamadryas_hamadryas_Abh22_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247460.1_Papio_hamadryas_hamadryas_Abh51_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTNAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247444.1_Papio_hamadryas_hamadryas_Abh21_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247453.1_Papio_hamadryas_hamadryas_Abh31_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247527.1_Papio_hamadryas_hamadryas_Bah16_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247534.1_Papio_hamadryas_hamadryas_Tif4_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247530.1_Papio_hamadryas_hamadryas_Bah23_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247548.1_Papio_hamadryas_hamadryas_Akl3_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCGCCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'AY247533.1_Papio_hamadryas_hamadryas_Tif3_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693013.1_Papio_hamadryas_317PHGer_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693096.1_Papio_hamadryas_1597PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693097.1_Papio_hamadryas_1599PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693098.1_Papio_hamadryas_1593PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693094.1_Papio_hamadryas_1603PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATCC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693095.1_Papio_hamadryas_1598PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATCC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KM267329.1_Papio_hamadryas_1605PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693076.1_Papio_hamadryas_118PHDhi_dloop'	CTAATGGATAACCCAACAGTAATACATAGCATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693036.1_Papio_hamadryas_Abh068_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693047.1_Papio_hamadryas_Akl006_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693048.1_Papio_hamadryas_Bah002_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693093.1_Papio_hamadryas_1604PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KM267328.1_Papio_hamadryas_1601PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693089.1_Papio_hamadryas_1594PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693090.1_Papio_hamadryas_1596PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693091.1_Papio_hamadryas_1600PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693092.1_Papio_hamadryas_1602PHDad_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAACCGTACAGTATTACATAACGTTATTTACTGGACATAGCACATACCATTC-AGAAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693056.1_Papio_hamadryas_Bah014_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693057.1_Papio_hamadryas_Bah015_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693050.1_Papio_hamadryas_Bah004_dloop'	CTAATGGATAACCCAACAGTAATACATAGCATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693068.1_Papio_hamadryas_Tif010_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693083.1_Papio_hamadryas_417PHBu_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCTCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693084.1_Papio_hamadryas_418PHBuL_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCTCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693055.1_Papio_hamadryas_Bah012_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693059.1_Papio_hamadryas_Bah019_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693060.1_Papio_hamadryas_Bah021_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693061.1_Papio_hamadryas_Bah022_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693029.1_Papio_hamadryas_Abh046_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCCTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693032.1_Papio_hamadryas_Abh056_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693034.1_Papio_hamadryas_Abh063_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693043.1_Papio_hamadryas_Abh095_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCGCCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693046.1_Papio_hamadryas_Akl005_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCGCCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693045.1_Papio_hamadryas_Akl004_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693049.1_Papio_hamadryas_Bah003_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCTATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693051.1_Papio_hamadryas_Bah005_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCTATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693052.1_Papio_hamadryas_Bah006_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCTATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693058.1_Papio_hamadryas_Bah016_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693063.1_Papio_hamadryas_Tif002_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693064.1_Papio_hamadryas_Tif005_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693066.1_Papio_hamadryas_Tif007_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693069.1_Papio_hamadryas_Tif013_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693070.1_Papio_hamadryas_Tif014_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693071.1_Papio_hamadryas_Tif015_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693073.1_Papio_hamadryas_Tif019_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693074.1_Papio_hamadryas_Tif022_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACTTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693026.1_Papio_hamadryas_Abh027_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693027.1_Papio_hamadryas_Abh030_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693030.1_Papio_hamadryas_Abh049_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693031.1_Papio_hamadryas_Abh055_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693033.1_Papio_hamadryas_Abh060_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693038.1_Papio_hamadryas_Abh078_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693039.1_Papio_hamadryas_Abh085_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693040.1_Papio_hamadryas_Abh086_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693044.1_Papio_hamadryas_Akl001_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693053.1_Papio_hamadryas_Bah009_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693054.1_Papio_hamadryas_Bah010_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693062.1_Papio_hamadryas_Tif001_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693065.1_Papio_hamadryas_Tif006_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693067.1_Papio_hamadryas_Tif008_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693072.1_Papio_hamadryas_Tif017_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693075.1_Papio_hamadryas_117PHDhi_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693077.1_Papio_hamadryas_119PHDhi_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693081.1_Papio_hamadryas_415PHBuH_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KM267332.1_Papio_hamadryas_DW167PHSab_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGAATATCAACAGACCAGACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACCATTC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809047.1_Papio_hamadryas_B2_3_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809060.1_Papio_hamadryas_B1_Fred_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGCCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809061.1_Papio_hamadryas_B1_Lila_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGCCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809062.1_Papio_hamadryas_B1_Sara_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGCCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809063.1_Papio_hamadryas_B1_Tracy_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGCCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808833.1_Papio_hamadryas_B1_Carot_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808834.1_Papio_hamadryas_B1_DJ_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808835.1_Papio_hamadryas_B1_Donald_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808836.1_Papio_hamadryas_B1_Obama_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808837.1_Papio_hamadryas_B1_Pat_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808838.1_Papio_hamadryas_B1_Sony_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808839.1_Papio_hamadryas_B1_Stalker_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808840.1_Papio_hamadryas_B1_Stril_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808841.1_Papio_hamadryas_B1_Tommos_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808842.1_Papio_hamadryas_B1_Wazza_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808843.1_Papio_hamadryas_B3_30_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808844.1_Papio_hamadryas_B3_34_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808845.1_Papio_hamadryas_B4_10_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808846.1_Papio_hamadryas_B4_35_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808847.1_Papio_hamadryas_B4_9_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808848.1_Papio_hamadryas_B5_1_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808849.1_Papio_hamadryas_B5_9_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693009.1_Papio_hamadryas_313PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTGTCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693014.1_Papio_hamadryas_318PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTGTCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693008.1_Papio_hamadryas_312PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTCAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693011.1_Papio_hamadryas_315PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTCAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693017.1_Papio_hamadryas_321PHMie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTCAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693022.1_Papio_hamadryas_326PHMie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTCAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809064.1_Papio_hamadryas_B1_Edwina_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCGAACCTGAGTCAATCGTACAGTATTACATAACGTTATTTATCGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808973.1_Papio_hamadryas_B1_Amina_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808974.1_Papio_hamadryas_B1_Andy_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808975.1_Papio_hamadryas_B1_Archer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808976.1_Papio_hamadryas_B1_Awash_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808977.1_Papio_hamadryas_B1_Cef_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808978.1_Papio_hamadryas_B1_Clea_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808979.1_Papio_hamadryas_B1_Dinich_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808980.1_Papio_hamadryas_B1_Emma_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808981.1_Papio_hamadryas_B1_Forest_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808982.1_Papio_hamadryas_B1_Fro_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808983.1_Papio_hamadryas_B1_Honda_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808984.1_Papio_hamadryas_B1_Jah_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808985.1_Papio_hamadryas_B1_Jeff_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808986.1_Papio_hamadryas_B1_Julie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808987.1_Papio_hamadryas_B1_Kate_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808988.1_Papio_hamadryas_B1_Ken_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808989.1_Papio_hamadryas_B1_Lola_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808990.1_Papio_hamadryas_B1_Mimi_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808991.1_Papio_hamadryas_B1_Momo_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808992.1_Papio_hamadryas_B1_OEB_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808993.1_Papio_hamadryas_B1_Papaya_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808994.1_Papio_hamadryas_B1_Peach_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808995.1_Papio_hamadryas_B1_Petunia_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808996.1_Papio_hamadryas_B1_Pippen_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808997.1_Papio_hamadryas_B1_Porsche_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808998.1_Papio_hamadryas_B1_Rachel_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ808999.1_Papio_hamadryas_B1_Shato_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809000.1_Papio_hamadryas_B1_Skippy_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809001.1_Papio_hamadryas_B1_Smarty_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809002.1_Papio_hamadryas_B1_Sophie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809003.1_Papio_hamadryas_B1_Sue_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809004.1_Papio_hamadryas_B1_Tap_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809005.1_Papio_hamadryas_B1_Tashaga_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809006.1_Papio_hamadryas_B1_Torn_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809007.1_Papio_hamadryas_B1_Trish_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809008.1_Papio_hamadryas_B1_Yirdaw_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809009.1_Papio_hamadryas_B1_Zac_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809010.1_Papio_hamadryas_B1_Zodu_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809011.1_Papio_hamadryas_B1_Zoe_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809012.1_Papio_hamadryas_B2_1_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809013.1_Papio_hamadryas_B3_1_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809014.1_Papio_hamadryas_B3_39_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809015.1_Papio_hamadryas_B4_29_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809016.1_Papio_hamadryas_B5_11_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809017.1_Papio_hamadryas_B5_22_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809018.1_Papio_hamadryas_B5_3_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCGTGTACTACCCCATGGATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809042.1_Papio_hamadryas_B1_Lizzy_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTCATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809043.1_Papio_hamadryas_B1_MM_dloop'	CTAATGGACAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTCATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693018.1_Papio_hamadryas_322PHMie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATCCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809036.1_Papio_hamadryas_B1_Daisy_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809037.1_Papio_hamadryas_B1_Jabba_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809038.1_Papio_hamadryas_B1_Jack_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809039.1_Papio_hamadryas_B1_Loo_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809040.1_Papio_hamadryas_B3_36_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809041.1_Papio_hamadryas_B5_7_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693001.1_Papio_hamadryas_300PHASt_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693004.1_Papio_hamadryas_303PHASt_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693005.1_Papio_hamadryas_304PHASt_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809049.1_Papio_hamadryas_B2_6_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809050.1_Papio_hamadryas_B3_10_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTTCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693003.1_Papio_hamadryas_302PHASt_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808958.1_Papio_hamadryas_B1_Betty_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808959.1_Papio_hamadryas_B1_Dundee_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808960.1_Papio_hamadryas_B1_Ford_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808961.1_Papio_hamadryas_B1_Hiwot_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808962.1_Papio_hamadryas_B1_Jill_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808963.1_Papio_hamadryas_B1_Melon_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808964.1_Papio_hamadryas_B1_Mick_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808965.1_Papio_hamadryas_B1_Sage_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808966.1_Papio_hamadryas_B1_Tory_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808967.1_Papio_hamadryas_B2_19_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808968.1_Papio_hamadryas_B3_11_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808969.1_Papio_hamadryas_B3_2_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808970.1_Papio_hamadryas_B3_20_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808971.1_Papio_hamadryas_B3_29_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ808972.1_Papio_hamadryas_B5_12_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KM267322.1_Papio_anubis_x_hamadryas_0327PXWol_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KM267323.1_Papio_anubis_x_hamadryas_0328PXWol_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KM267324.1_Papio_anubis_x_hamadryas_0329PXWol_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KM267325.1_Papio_anubis_x_hamadryas_0330PXWol_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KM267326.1_Papio_anubis_x_hamadryas_0331PXWol_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTCTCACCACGGATGACCCCCCTCACTT
+	'KJ809019.1_Papio_hamadryas_B1_Critical_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAACTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809020.1_Papio_hamadryas_B1_Wendell_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAACTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809021.1_Papio_hamadryas_B3_40_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAACTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693007.1_Papio_hamadryas_311PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693015.1_Papio_hamadryas_319PHGer_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693020.1_Papio_hamadryas_324PHMie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KF693021.1_Papio_hamadryas_325PHMie_dloop'	CTAATGGATAACCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGTACTACCCCATGAATATCAACAGACCAAACCTGAGTTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGGAAATTCTTTTCACCACGGATGACCCCCCTCACTT
+	'KJ809065.1_Papio_hamadryas_B1_Salata_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAACCGTACAGTGTTACATAACATTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809066.1_Papio_hamadryas_B3_26_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAACCGTACAGTGTTACATAACATTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809067.1_Papio_hamadryas_B3_8_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAACCGTACAGTGTTACATAACATTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808889.1_Papio_hamadryas_B1_Abebich_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808890.1_Papio_hamadryas_B1_Arfincha_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808891.1_Papio_hamadryas_B1_Bali_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808892.1_Papio_hamadryas_B1_Cookie_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808893.1_Papio_hamadryas_B1_Den_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808894.1_Papio_hamadryas_B1_Ethan_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808895.1_Papio_hamadryas_B1_Evangadi_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808896.1_Papio_hamadryas_B1_Frewote_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808897.1_Papio_hamadryas_B1_Marmush_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808898.1_Papio_hamadryas_B1_Mathius_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808899.1_Papio_hamadryas_B1_Maxine_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808900.1_Papio_hamadryas_B1_Mywindow_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808901.1_Papio_hamadryas_B1_Olive_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808902.1_Papio_hamadryas_B1_Steffi_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808903.1_Papio_hamadryas_B1_Titi_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808904.1_Papio_hamadryas_B2_2_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808905.1_Papio_hamadryas_B2_29_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808906.1_Papio_hamadryas_B3_28_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808907.1_Papio_hamadryas_B3_35_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808908.1_Papio_hamadryas_B4_26_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808909.1_Papio_hamadryas_B4_28_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808910.1_Papio_hamadryas_B5_19_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808911.1_Papio_hamadryas_B5_2_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808912.1_Papio_hamadryas_B5_25_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808913.1_Papio_hamadryas_B5_4_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808914.1_Papio_hamadryas_B5_5_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809055.1_Papio_hamadryas_B4_15_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809056.1_Papio_hamadryas_B4_30_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809057.1_Papio_hamadryas_B4_32_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCGAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809044.1_Papio_hamadryas_B3_19_dloop'	CTAATGGATAACCCAACAGTAGTACATAACATGTCCTCCCAAAGCTCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809045.1_Papio_hamadryas_B4_34_dloop'	CTAATGGATAACCCAACAGTAGTACATAACATGTCCTCCCAAAGCTCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809046.1_Papio_hamadryas_B5_14_dloop'	CTAATGGATAACCCAACAGTAGTACATAACATGTCCTCCCAAAGCTCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809048.1_Papio_hamadryas_B2_5_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTTCCAAAGCTCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809022.1_Papio_hamadryas_B1_Clyde_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809023.1_Papio_hamadryas_B1_Demi_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809024.1_Papio_hamadryas_B1_Fawn_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809025.1_Papio_hamadryas_B1_Kitten_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809026.1_Papio_hamadryas_B1_Rea_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809027.1_Papio_hamadryas_B1_Teddy_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809028.1_Papio_hamadryas_B2_33_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809029.1_Papio_hamadryas_B3_41_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809030.1_Papio_hamadryas_B4_16_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809031.1_Papio_hamadryas_B4_27_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809032.1_Papio_hamadryas_B4_31_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809033.1_Papio_hamadryas_B4_8_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809034.1_Papio_hamadryas_B5_24_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809035.1_Papio_hamadryas_B5_8_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809069.1_Papio_hamadryas_B4_23_dloop'	CTAATGAATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCTTCACCACGGATGACCCCCCTCACTT
+	'KJ808915.1_Papio_hamadryas_B1_Ashenafi_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808916.1_Papio_hamadryas_B1_CandyDarian_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808917.1_Papio_hamadryas_B1_Chaf_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808918.1_Papio_hamadryas_B1_Dawno_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808919.1_Papio_hamadryas_B1_Dusty_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808920.1_Papio_hamadryas_B1_FakeDundee_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808921.1_Papio_hamadryas_B1_Frodo_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808922.1_Papio_hamadryas_B1_Gump_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808923.1_Papio_hamadryas_B1_Herb_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808924.1_Papio_hamadryas_B1_Iris_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808925.1_Papio_hamadryas_B1_Joro_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808926.1_Papio_hamadryas_B1_juv_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808927.1_Papio_hamadryas_B1_Koshy_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808928.1_Papio_hamadryas_B1_Lilly_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808929.1_Papio_hamadryas_B1_Mac_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808930.1_Papio_hamadryas_B1_Marigold_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808931.1_Papio_hamadryas_B1_Mazda_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808932.1_Papio_hamadryas_B1_Monica_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808933.1_Papio_hamadryas_B1_Naomi_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808934.1_Papio_hamadryas_B1_Nikon_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808935.1_Papio_hamadryas_B1_Ourwall_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808936.1_Papio_hamadryas_B1_Patch_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808937.1_Papio_hamadryas_B1_Pete_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808938.1_Papio_hamadryas_B1_Rose_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808939.1_Papio_hamadryas_B1_Ruggee_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808940.1_Papio_hamadryas_B1_Saba_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808941.1_Papio_hamadryas_B1_Sam_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808942.1_Papio_hamadryas_B1_Serious_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808943.1_Papio_hamadryas_B1_Skivy_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808944.1_Papio_hamadryas_B1_Toni_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808945.1_Papio_hamadryas_B1_Yane_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808946.1_Papio_hamadryas_B1_Yebetale_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808947.1_Papio_hamadryas_B2_16_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808948.1_Papio_hamadryas_B2_7_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808949.1_Papio_hamadryas_B2_8_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808950.1_Papio_hamadryas_B3_13_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808951.1_Papio_hamadryas_B3_23_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808952.1_Papio_hamadryas_B3_25_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808953.1_Papio_hamadryas_B3_27_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808954.1_Papio_hamadryas_B3_4_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808955.1_Papio_hamadryas_B3_6_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808956.1_Papio_hamadryas_B5_13_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808957.1_Papio_hamadryas_B5_21_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809071.1_Papio_hamadryas_B1_Mabel_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809070.1_Papio_hamadryas_B5_10_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809051.1_Papio_hamadryas_B1_Eleni_dloop'	CTAATGGATAATCCAACAGTAATACATAGCATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809052.1_Papio_hamadryas_B4_1_dloop'	CTAATGGATAATCCAACAGTAATACATAGCATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809053.1_Papio_hamadryas_B4_20_dloop'	CTAATGGATAATCCAACAGTAATACATAGCATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809054.1_Papio_hamadryas_B5_15_dloop'	CTAATGGATAATCCAACAGTAATACATAGCATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808850.1_Papio_hamadryas_B1_Abba_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808851.1_Papio_hamadryas_B1_Abu_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808852.1_Papio_hamadryas_B1_Bubba_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808853.1_Papio_hamadryas_B1_Crash_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808854.1_Papio_hamadryas_B1_Doho_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808855.1_Papio_hamadryas_B1_Eli_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808856.1_Papio_hamadryas_B1_Filly_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808857.1_Papio_hamadryas_B1_Hasna_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808858.1_Papio_hamadryas_B1_Josie/Jojo_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808859.1_Papio_hamadryas_B1_Kiki_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808860.1_Papio_hamadryas_B1_Kokoby_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808861.1_Papio_hamadryas_B1_Maggie_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808862.1_Papio_hamadryas_B1_Mary_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808863.1_Papio_hamadryas_B1_Mercury_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808864.1_Papio_hamadryas_B1_Meta_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808865.1_Papio_hamadryas_B1_Molly_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808866.1_Papio_hamadryas_B1_Nuriya_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808867.1_Papio_hamadryas_B1_Ozlo_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808868.1_Papio_hamadryas_B1_Rip_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808869.1_Papio_hamadryas_B1_Rita_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808870.1_Papio_hamadryas_B1_Rock_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808871.1_Papio_hamadryas_B1_Shahrina_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808872.1_Papio_hamadryas_B1_Sobure_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808873.1_Papio_hamadryas_B1_Sorson_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808874.1_Papio_hamadryas_B1_Sosha_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808875.1_Papio_hamadryas_B1_Trip_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808876.1_Papio_hamadryas_B1_Tulip_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808877.1_Papio_hamadryas_B1_Zaf_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808878.1_Papio_hamadryas_B2_10_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808879.1_Papio_hamadryas_B2_14_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808880.1_Papio_hamadryas_B3_14_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808881.1_Papio_hamadryas_B3_21_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808882.1_Papio_hamadryas_B4_17_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808883.1_Papio_hamadryas_B4_18_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808884.1_Papio_hamadryas_B4_19_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808885.1_Papio_hamadryas_B4_5_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808886.1_Papio_hamadryas_B4_7_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808887.1_Papio_hamadryas_B5_16_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ808888.1_Papio_hamadryas_B5_17_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809068.1_Papio_hamadryas_B3_33_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809058.1_Papio_hamadryas_B3_24_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KJ809059.1_Papio_hamadryas_B4_6_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267315.1_Papio_hamadryas_0241PHDur_dloop'	TTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATATCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275443.1_Papio_hamadryas_hamadryas_P60_Mol_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275393.1_Papio_hamadryas_hamadryas_P10_Dur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275437.1_Papio_hamadryas_hamadryas_P54_Gel_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267316.1_Papio_hamadryas_0243PHDur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275389.1_Papio_hamadryas_hamadryas_P6_Fur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTANTCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275455.1_Papio_hamadryas_hamadryas_P74_Kub_dloop'	TTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACTATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693025.1_Papio_hamadryas_396PHAfb_dloop'	TTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACTATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275386.1_Papio_hamadryas_hamadryas_P3_Fur_dloop'	CTAATGGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACTTGAATTANTCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275395.1_Papio_hamadryas_hamadryas_P12_Dur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACNGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275404.1_Papio_hamadryas_hamadryas_P21_Aba_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275396.1_Papio_hamadryas_hamadryas_P13_Dur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGNCCCCCCTCACTT
+	'AF275398.1_Papio_hamadryas_hamadryas_P15_Aba_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275423.1_Papio_hamadryas_hamadryas_P40_Dog_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275402.1_Papio_hamadryas_hamadryas_P19_Aba_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275387.1_Papio_hamadryas_hamadryas_P4_Fur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGNCCCCCCTCACTT
+	'AF275414.1_Papio_hamadryas_hamadryas_P31_Abd_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCANCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275407.1_Papio_hamadryas_hamadryas_P24_Aba_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAANAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275408.1_Papio_hamadryas_hamadryas_P25_Aba_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAANAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACNTAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275392.1_Papio_hamadryas_hamadryas_P9_Fur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTANTCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275431.1_Papio_hamadryas_hamadryas_P48_Gel_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGNATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692990.1_Papio_hamadryas_226PHHal_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACCATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275394.1_Papio_hamadryas_hamadryas_P11_Dur_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCANCAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275401.1_Papio_hamadryas_hamadryas_P18_Aba_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275433.1_Papio_hamadryas_hamadryas_P50_Gel_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCANCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692971.1_Papio_hamadryas_112PHKub_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693002.1_Papio_hamadryas_301PHASt_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAACCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275397.1_Papio_hamadryas_hamadryas_P14_Aba_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGNCCCCCCTCACTT
+	'AF275411.1_Papio_hamadryas_hamadryas_P28_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAANAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275416.1_Papio_hamadryas_hamadryas_P33_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275418.1_Papio_hamadryas_hamadryas_P35_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275412.1_Papio_hamadryas_hamadryas_P29_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACNGATGACCCCCCTCACTT
+	'AF275419.1_Papio_hamadryas_hamadryas_P36_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275420.1_Papio_hamadryas_hamadryas_P37_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAANATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275417.1_Papio_hamadryas_hamadryas_P34_Abd_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAGTCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275439.1_Papio_hamadryas_hamadryas_P56_Mol_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACCGTCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275428.1_Papio_hamadryas_hamadryas_P45_Deb_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGGATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCTTCACCACGGATGACCCCCCTCACTT
+	'AF275434.1_Papio_hamadryas_hamadryas_P51_Gel_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATCACCCCATGGATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCTTCACCACGGATGACCCCCCTCACTT
+	'AF275406.1_Papio_hamadryas_hamadryas_P23_Aba_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692973.1_Papio_hamadryas_114PHKub_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGAGGACCCCCCTCACTT
+	'AF275400.1_Papio_hamadryas_hamadryas_P17_Aba_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275429.1_Papio_hamadryas_hamadryas_P46_Deb_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275446.1_Papio_hamadryas_hamadryas_P65_Bbr_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692996.1_Papio_hamadryas_235PHFil_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATACCAACAAACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692975.1_Papio_hamadryas_206PHHim_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692980.1_Papio_hamadryas_211PHHim_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692974.1_Papio_hamadryas_115PHMen_dloop'	CTAATAGATAATCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275430.1_Papio_hamadryas_hamadryas_P47_Deb_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAATATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692969.1_Papio_hamadryas_110PHKub_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAATATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692976.1_Papio_hamadryas_207PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692979.1_Papio_hamadryas_210PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692981.1_Papio_hamadryas_212PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692977.1_Papio_hamadryas_208PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692982.1_Papio_hamadryas_213PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF692983.1_Papio_hamadryas_214PHHim_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693023.1_Papio_hamadryas_391PHAfb_dloop'	CTAATAGATAACCTAACAGTAATACATAACATGTCCTTCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATCACATAACATTATTTATCGGACATAGTACATACCATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693006.1_Papio_hamadryas_310PHGer_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693012.1_Papio_hamadryas_316PHGer_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACGTTATTTATCGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267317.1_Papio_anubis_x_hamadryas_0305PXAFa_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267318.1_Papio_anubis_x_hamadryas_0306PXAFa_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267319.1_Papio_anubis_x_hamadryas_0307PXAFa_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267320.1_Papio_anubis_x_hamadryas_0308PXAFa_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267321.1_Papio_anubis_x_hamadryas_0309PXAFa_dloop'	CTAATGGATAATCCAACAGTAATACATAACATGTCTTCCCAAAGCTTATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACCATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693016.1_Papio_hamadryas_320PHMie_dloop'	CTAACAGATAATCCAACAGTAATACATAACATGTCCCTCCAAAGTTCATGCACTGCCCCGTGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATATTATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693019.1_Papio_hamadryas_323PHMie_dloop'	CTAACAGATAATCCAACAGTAATACATAACATGTCCCTCCAAAGTTCATGCACTGCCCCGTGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATATTATCC-AGAAAACCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693157.1_Papio_anubis_0333PAAda_dloop'	CTAATGGATAACCCAACAGTAATACATGACATGCCCTTCCAAAGTTCATGCATCACCCTATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAATATCATTTGTCGGACATAGTACATATTATCC-AAAAAATCCTTTTCACCACGGATGACCCCCCCCACTT
+	'KF693164.1_Papio_anubis_0340PAWen_dloop'	CTAATGAATAACCCAACAGTAATACATGACATGCCCTTCCAAAGTTCATGCATCACCCTATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAATATCATTTGTCGGACATAGTACATATTATCC-AAAAAATCCTTTTCACTACGGATGACCCCCCCCACTT
+	'KF693165.1_Papio_anubis_0341PAWen_dloop'	CTAATGAATAACCCAACAGTAATACATGACATGCCCTTCCAAAGTTCATGCATCACCCTATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAATATCATTTGTCGGACATAGTACATATTATCC-AAAAAATCCTTTTCACTACGGATGACCCCCCCCACTT
+	'KF693167.1_Papio_anubis_0343PAWen_dloop'	CTAATGAATAACCCAACAGTAATACATGACATGCCCTTCCAAAGTTCATGCATCACCCTATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAATATCATTTGTCGGACATAGTACATATTATCC-AAAAAATCCTTTTCACTACGGATGACCCCCCCCACTT
+	'KF693166.1_Papio_anubis_0342PAWen_dloop'	CTAATGAATAACCCAACAGTAATACATGACATGCCCTTCCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATCACATAATATCATTTGTCGGACATAGTACATATTATCC-AAAAAATCCTTTTCACTACGGATGACCCCCCCCACTT
+	'KF693156.1_Papio_anubis_0332PAAda_dloop'	CTAATGGACAATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGTATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693158.1_Papio_anubis_0334PAAda_dloop'	CTAATGGACAATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGTATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693159.1_Papio_anubis_0335PAAda_dloop'	CTAATGGACAATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGTATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693160.1_Papio_anubis_0336PAAda_dloop'	CTAATGGACAATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGTATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATCGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693161.1_Papio_anubis_0337PAAla_dloop'	CTAATGGACGATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGCATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693162.1_Papio_anubis_0338PAAla_dloop'	CTAATGGACGATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGCATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCATGGATGACCCCCCTCACTT
+	'KF693163.1_Papio_anubis_0339PAAla_dloop'	CTAATGGACGATCCAACAGTAGTACATAACATGTCCCTCCAAAGTTCATGCATCACCCCATGGATATCAACAGACCAGGCCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGTACATACTATCC-AGAAAGTCCTTCTCACCATGGATGACCCCCCTCACTT
+	'KF693168.1_Papio_anubis_0344PAMan_dloop'	CTAATGGATAATCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693169.1_Papio_anubis_0345PAMan_dloop'	CTAATGGATAATCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693170.1_Papio_anubis_0346PAMan_dloop'	CTAATGGATAATCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693171.1_Papio_anubis_0347PAMan_dloop'	CTAATGGATAATCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693172.1_Papio_anubis_0348PAMan_dloop'	CTAATGGATAACCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693173.1_Papio_anubis_0349PAMan_dloop'	CTAATGGATAACCCAACAGTAACACATGACATGTTCTTTCAAAGTTCATGCATCACCCTACGAATATCAACAGACCAAATCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693088.1_Papio_hamadryas_1595PHDad_dloop'	TTAACAGATAATCCAACAGTAATACATAACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATGATGTTATTTATTGGACATAGTACATACTATCC-AGAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275453.1_Papio_hamadryas_hamadryas_P72_Kub_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACNGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGNACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGNATGNCCCCCCTCACTT
+	'AF275454.1_Papio_hamadryas_hamadryas_P73_Kub_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCGTGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGNACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGNATGACCCCCCTCACTT
+	'KF693024.1_Papio_hamadryas_395PHAfb_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'KF692970.1_Papio_hamadryas_111PHKub_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'AF275435.1_Papio_hamadryas_hamadryas_P52_Gel_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGNATGACCCCCCTCACTT
+	'AF275432.1_Papio_hamadryas_hamadryas_P49_Gel_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'AF275436.1_Papio_hamadryas_hamadryas_P53_Gel_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'KF692994.1_Papio_hamadryas_231PHHal_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'KF692993.1_Papio_hamadryas_230PHHal_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCTCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'KF692978.1_Papio_hamadryas_209PHHim_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'AF275452.1_Papio_hamadryas_hamadryas_P71_Kub_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCANCAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGNATGACCCCCCTCACTT
+	'KF692998.1_Papio_hamadryas_237PHFil_dloop'	TTAATGGATAGTCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATCGGACATAGCACATACTATCC-AGAAAATCCTTCTCACTACGGATGACCCCCCTCACTT
+	'KF693010.1_Papio_hamadryas_314PHGer_dloop'	CTAATGGATAACCCAGCAGTAATACATAACATGTCCTTCCAAGGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACGTTATTTATTGGACATAGCACATACTATCC-AGAAAGTCCTTTTCACCACGGATGACCCCCCTCACTT
+	'AF275422.1_Papio_hamadryas_hamadryas_P39_Dog_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATNNATATCAACAGACCAAACCTGNATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275427.1_Papio_hamadryas_hamadryas_P44_Dog_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692999.1_Papio_hamadryas_238PHFil_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275415.1_Papio_hamadryas_hamadryas_P32_Abd_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275410.1_Papio_hamadryas_hamadryas_P27_Aba_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275413.1_Papio_hamadryas_hamadryas_P30_Abd_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275424.1_Papio_hamadryas_hamadryas_P41_Dog_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693000.1_Papio_hamadryas_239PHFil_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275421.1_Papio_hamadryas_hamadryas_P38_Abd_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275399.1_Papio_hamadryas_hamadryas_P16_Aba_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275405.1_Papio_hamadryas_hamadryas_P22_Aba_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275447.1_Papio_hamadryas_hamadryas_P66_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692967.1_Papio_hamadryas_062PHBea_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692968.1_Papio_hamadryas_063PHBea_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCTCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693085.1_Papio_hamadryas_419PHBuL_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCTATGAATATCAACAGACCAAACCTGAATTGATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693035.1_Papio_hamadryas_Abh065_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693041.1_Papio_hamadryas_Abh088_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267331.1_Papio_hamadryas_DW104PHIra_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693028.1_Papio_hamadryas_Abh041_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693037.1_Papio_hamadryas_Abh070_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693042.1_Papio_hamadryas_Abh094_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693078.1_Papio_hamadryas_120PHDhi_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693079.1_Papio_hamadryas_413PHBuH_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693080.1_Papio_hamadryas_414PHBuH_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693082.1_Papio_hamadryas_416PHBuH_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693086.1_Papio_hamadryas_420PHBuL_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693087.1_Papio_hamadryas_421PHBuL_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267327.1_Papio_hamadryas_0413PHBuH_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'KM267330.1_Papio_hamadryas_DW037PHRay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATTCTCCTCACCACGGATGACCCCCCTCACTT
+	'AF275445.1_Papio_hamadryas_hamadryas_P64_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275451.1_Papio_hamadryas_hamadryas_P70_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCTTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTCCTCACCACGNATGACCCCCCTCACTT
+	'AF275456.1_Papio_hamadryas_hamadryas_P75_Kub_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAANAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275457.1_Papio_hamadryas_hamadryas_P76_Kub_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAANAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275440.1_Papio_hamadryas_hamadryas_P57_Mol_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATTC-AAAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275441.1_Papio_hamadryas_hamadryas_P58_Mol_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692987.1_Papio_hamadryas_220PHMen_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATTACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692986.1_Papio_hamadryas_218PHMen_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGGCATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692984.1_Papio_hamadryas_215PHMen_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692985.1_Papio_hamadryas_217PHMen_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATCGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275449.1_Papio_hamadryas_hamadryas_P68_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTGTTC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692972.1_Papio_hamadryas_113PHKub_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTGTTC-AGAAAGTCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275426.1_Papio_hamadryas_hamadryas_P43_Dog_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275425.1_Papio_hamadryas_hamadryas_P42_Dog_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692995.1_Papio_hamadryas_232PHFil_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692997.1_Papio_hamadryas_236PHFil_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAGCCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275448.1_Papio_hamadryas_hamadryas_P67_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTGTTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275450.1_Papio_hamadryas_hamadryas_P69_Bbr_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTGTTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'KF693129.1_Papio_anubis_0181PATes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGCATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275459.1_Papio_cynocephalus_anubis_P78_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275461.1_Papio_cynocephalus_anubis_P80_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATNGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275458.1_Papio_cynocephalus_anubis_P77_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275460.1_Papio_cynocephalus_anubis_P79_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275462.1_Papio_cynocephalus_anubis_P81_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275463.1_Papio_cynocephalus_anubis_P82_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275464.1_Papio_cynocephalus_anubis_P83_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275467.1_Papio_cynocephalus_anubis_P86_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275469.1_Papio_cynocephalus_anubis_P88_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275470.1_Papio_cynocephalus_anubis_P89_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275471.1_Papio_cynocephalus_anubis_P90_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275472.1_Papio_cynocephalus_anubis_P91_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275473.1_Papio_cynocephalus_anubis_P92_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275474.1_Papio_cynocephalus_anubis_P93_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275475.1_Papio_cynocephalus_anubis_P94_Tes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693130.1_Papio_anubis_0182PATes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693131.1_Papio_anubis_0183PATes_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693146.1_Papio_anubis_0200PAHay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693147.1_Papio_anubis_0201PAHay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693148.1_Papio_anubis_0202PAHay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693149.1_Papio_anubis_0203PAHay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693150.1_Papio_anubis_0204PAHay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCTCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAATATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275444.1_Papio_hamadryas_hamadryas_P61_Mol_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGNCCCCCCTCACTT
+	'KF693125.1_Papio_anubis_0175PASha_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693126.1_Papio_anubis_0176PASha_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693127.1_Papio_anubis_0177PASha_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693128.1_Papio_anubis_0178PASha_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGCCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTGTTACATAACATTATTTATTGGACATAGCACATACTATTC-AAAAAATCCTCCTCACCACGGATGACCCCCCTCACTT
+	'KF693140.1_Papio_anubis_0192PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693141.1_Papio_anubis_0193PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693142.1_Papio_anubis_0194PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693143.1_Papio_anubis_0195PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693144.1_Papio_anubis_0196PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693145.1_Papio_anubis_0197PAHad_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAGACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693132.1_Papio_anubis_0184PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693133.1_Papio_anubis_0185PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693134.1_Papio_anubis_0186PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693135.1_Papio_anubis_0187PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693136.1_Papio_anubis_0188PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693137.1_Papio_anubis_0189PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693138.1_Papio_anubis_0190PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275465.1_Papio_cynocephalus_anubis_P84_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275466.1_Papio_cynocephalus_anubis_P85_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275468.1_Papio_cynocephalus_anubis_P87_Hay_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF693139.1_Papio_anubis_0191PAGri_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275385.1_Papio_hamadryas_hamadryas_P2_Fur_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275403.1_Papio_hamadryas_hamadryas_P20_Aba_dloop'	TTAATGGATAGCCCAACAGTAATACATAACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KM267314.1_Papio_hamadryas_0240PHDur_dloop'	TTAATGGATAGCCCAACAGTAATACATAACATGTCCCTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692988.1_Papio_hamadryas_223PHHal_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692991.1_Papio_hamadryas_227PHHal_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692989.1_Papio_hamadryas_225PHHal_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCGTGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'KF692992.1_Papio_hamadryas_229PHHal_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCATCACCCCGTGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTACTGGACATAGCACATACTATCC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275438.1_Papio_hamadryas_hamadryas_P55_Mol_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275442.1_Papio_hamadryas_hamadryas_P59_Mol_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACCTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275388.1_Papio_hamadryas_hamadryas_P5_Fur_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTANTCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTN
+	'AF275384.1_Papio_hamadryas_hamadryas_P1_Fur_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGGATGACCCCCCTCACTT
+	'AF275409.1_Papio_hamadryas_hamadryas_P26_Aba_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACNGATGACCCCCCTCACTT
+	'AF275391.1_Papio_hamadryas_hamadryas_P8_Fur_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTANTCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+	'AF275390.1_Papio_hamadryas_hamadryas_P7_Fur_dloop'	TTAATGGATAGCCCAACAGTAATACATGACATGTCCTTCCAAAGTCCATGCACCACCCCATGAATATCAACAGACCAAACTTGAATTAATCGTACAGTATTACATAACATTATTTATTGGACATAGCACATACTATTC-AGAAAATCCTTCTCACCACGNATGACCCCCCTCACTT
+
+;
+end;
